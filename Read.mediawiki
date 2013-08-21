@@ -2,3 +2,8 @@
 * [http://scholar.google.ca/ Google Scholar]
 * [http://www.dblp.org/search/ DBLP]
 * [http://academic.research.microsoft.com/ Microsoft Academic Search]
+
+= News =
+* [http://techcrunch.com/ TechCrunch]
+* [http://www.popsci.com/ Popular Science]
+* [http://www.extremetech.com/ ExtremeTech]
