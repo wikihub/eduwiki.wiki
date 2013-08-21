@@ -10,14 +10,6 @@
 * [http://www.mhhe.com/mayfieldpub/tsw/home.htm Mayfield Handbook of Technical and Scientific Writing]
 *[http://www.cas.mcmaster.ca/~nedialk/COURSES/3I03/node6.html Communication Skills]
 
-= Literate Programming =
-* [http://www.literateprogramming.com/ Literate Programming]
-* [http://andyic.org/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution]
-* [http://www.youtube.com/watch?v=Av0PQDVTP4A Literate programming in the large]
-* [http://axiom-developer.org/axiom-website/litprog.html Literate programming example]
-* [http://daly.axiom-developer.org/ Timothy Daly]
-* [http://www.engr.mun.ca/~dpeters/7893/Notes/presentations/LiterateProgramming.pdf Literate Programming]
-
 = Writing Reproducible Papers =
 * [http://ivory.idyll.org/blog/replication-i.html Replication]
 * [http://207.245.165.89/applied-research/ncsa/8-an-overview-of-3d-data-content-file-formats-and-viewers.pdf 3D Data]
