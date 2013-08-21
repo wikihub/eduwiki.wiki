@@ -4,9 +4,8 @@
 * [http://www.objectmentor.com/index.html Object Mentor]
 
 = Literate Programming =
-* [https://www.youtube.com/watch?v=Av0PQDVTP4A Literate Programming in the Large]
 * [http://www.literateprogramming.com/ Literate Programming]
-* [http://aichrist.tumblr.com/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution]
+* [http://andyic.org/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution]
 * [http://www.youtube.com/watch?v=Av0PQDVTP4A Literate programming in the large]
 * [http://axiom-developer.org/axiom-website/litprog.html Literate programming example]
 * [http://daly.axiom-developer.org/ Timothy Daly]
