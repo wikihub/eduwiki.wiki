@@ -13,6 +13,5 @@
 * [[Automotive Software]]
 * [[Numerical Computation]]
 * [[Software Development]]
-* [[Technical Tools]]
 * [[Tips]]
 * [[Web Programming]]
