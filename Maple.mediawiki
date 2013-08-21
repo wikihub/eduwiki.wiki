@@ -1,0 +1,5 @@
+= Bookmarks =
+* [http://www.maplesoft.com/support/help/index.aspx Maple Online Help]
+* To type the dot on top of a variable, press Ctrl+Shift+'.
+* [http://www.maplesoft.com/support/help/Maple/view.aspx?path=efficiency Efficient Maple programming]
+* [http://www.mapleprimes.com/posts/41935-Maple-401 Maple 401]
