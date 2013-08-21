@@ -1,0 +1,3 @@
+= Simulink =
+* [http://www.mathworks.com/matlabcentral/fileexchange/4429-removing-simulinks-state-order-dependency-example-3/content/html/example3.html Simulink State Structure]
+* [http://www.mathworks.com/help/simulink/slref/model_cmd.html Calling a Simulink Model in MATLAB]
