@@ -1,0 +1,96 @@
+* [http://mindstorms.lego.com/en-us/default.aspx LEGO MINDSTORMS]
+
+= [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=rcx RCX ] =
+* [http://en.wikipedia.org/wiki/Lego_Mindstorms Software ]
+** [http://www.ibiblio.org/pub/linux/docs/HOWTO/other-formats/pdf/Lego.pdf Linux Tools ]
+** [http://www.faqs.org/docs/Linux-mini/Lego.html Linux Mini HOWTO ]
+* Hardware 
+** [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=camera Camera ]
+** [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=input Sensors ]
+
+= [http://mindstorms.lego.com/en-us/history/default.aspx NXT ] =
+* [http://cache.lego.com/upload/contentTemplating/Mindstorms2SupportFilesDownloads/otherfiles/download8CFD37F17F7EFCDC412AE7CEBF245C6A.zip Hardware ]
+** Sensors
+*** [http://www.hitechnic.com/products HiTechnic ]
+*** [http://www.vernier.com/probes/ Vernier ]
+*** [http://www.mindsensors.com/ Mind Sensors ]
+*** [http://www.techno-stuff.com/NXT.htm Techno Stuff ]
+*** [http://www.extremenxt.com/lego.htm Extreme NXT ]
+*** Camera
+**** [http://cmucam.org/ CMUcam ]
+**** [http://chdk.wikia.com/wiki/CHDK# CHDK ]
+**** [http://www.active-robots.com/products/mindstorms4schools/mindsensors.shtml  Vision Subsystem ]
+* [http://en.wikipedia.org/wiki/Lego_Mindstorms  Software ]
+** [http://www.mindstorms.rwth-aachen.de/  RWTH Mindstorms NXT Toolbox ]
+** [http://lejos.sourceforge.net/  Java for LEGO Mindstorms ]
+*** [http://www.juanantonio.info/lejos-ebook/  LeJOS book ]
+** [http://lejos-osek.sourceforge.net/  RTOS for LEGO Mindstorms ]
+** [http://www-verimag.imag.fr/~raymond/edu/lego/t2n/  Talk to NXT ]
+** [http://realterm.sourceforge.net/mindstorms.html  RealTerm ]
+** [http://home.comcast.net/~dplau/nxt_python/  NXT Python ]
+** [http://nxt.natulte.net/nxos/trac  NXOS ]
+** [http://www.teamhassenplug.org/NXT/NXTSoftware.html  Comparison Table ]
+= Bookmarks =
+* [http://www.thenxtstep.blogspot.com/  The NXT Step ]
+* [http://www.nxtasy.org/  nxtasy ]
+* [http://en.wikipedia.org/wiki/Lego_Mindstorms Wikipedia ]
+* [http://www.dmoz.org/Kids_and_Teens/Sports_and_Hobbies/Toys/Lego/Mindstorms//  Open Directory ]
+* [http://www.philohome.com/nxt.htm  LEGO NXT Hacks ]
+* [http://www.nxtcentral.com/  NXTCentral ]
+* [http://www.legoengineering.com/  LEGO Engineering ]
+* [http://www.bartneck.de/2008/03/09/lego-beyond-toys/  LEGO beyond toys ]
+* [http://lejosnxt.blogspot.com/  LeJOSNXT Blog ]
+= Videos =
+* [http://www.youtube.com/watch?v=v3eVX19HT3w  NXT Legway, very stable ]
+* [http://www.youtube.com/watch?v=f8jxGsg3p0Y  NXT Ballbot ]
+* [http://www.youtube.com/watch?v=zrjNvU3ap8w  Football ]
+* [http://www.youtube.com/watch?v=lpf2pK-gGKk  Limited Slip Differential ]
+* [http://www.legoengineering.com/index.php?option=com_content&view=article&id=121  Exploring Movement ]
+* [http://lejos-osek.sourceforge.net/videos.htm  nxtOSEK videos ]
+* [http://www.youtube.com/watch?v=f_4RFyHtIl8&feature=related  NXT Bicycle ]
+* [http://www.youtube.com/watch?v=OAukogqS_EU  Motorcycle ]
+* [http://www.youtube.com/watch?v=yPzkIH5oEzg  Gymnast ]
+= Tools =
+* [http://www.ldraw.org/ LDraw ]
+* [http://homepage.mac.com/t.lund/Lego/mac.html  Mac ]
+= Projects =
+* Segway 
+** [http://www.teamhassenplug.org/robots/legway/  Steve's Legway ]
+** [http://thenxtstep.blogspot.com/2007/03/gyro-working.html Gyro ]
+** [http://philohome.com/nxtway/nxtway.htm NXTway ]
+** [http://web.mac.com/ryo_watanabe/iWeb/Ryo%27s%20Holiday/NXTway-G.html NXTway-G ]
+** [http://www.engscope.com/jegway/ Jegway ]
+** [http://www.ee.kth.se/~mikaelj/segway_challenge/index.html Segway Challenge ]
+** [http://www.mathworks.com/matlabcentral/fileexchange/19147 NXTway-GS ]
+*** [http://lejos-osek.sourceforge.net/nxtway_gs.htm C API ]
+** [http://www.techbricks.nl/My-NXT-projects/nxt-self-balancing-segway-nxtway-robot.html NXTway Gyro ]
+** [http://www.pages.drexel.edu/~dml46/Tutorials/BalancingBot/Main.html Balancing Bot ]
+* Inverted Pendulum 
+** [http://www.youtube.com/watch?v=z_5Vhv581_I Swing-Up! ]
+* [http://thenxtstep.blogspot.com/2009/01/twice-nxtway-ballbot.html BallBot ]
+* [http://diydrones.com/profiles/blog/show?id=705844%3ABlogPost%3A32733 UAV ]
+* [http://www.youtube.com/watch?v=zrjNvU3ap8w Football ]
+* Camera 
+** [http://www.codeproject.com/KB/audio-video/lego_pan_tilt_camera.aspx Pan Tilt ]
+** [http://www.secondpage.de/tutorials/mindstorms/vr1_en.html Panorama ]
+* Cars 
+** [http://www.control.lth.se/~stefan/embedded.html Anti-skid ]
+** [http://www.autoblog.com/2009/08/11/video-limited-slip-differential-lego-style/ Limited Slip Differential ]
+** [http://www.mathworks.com/matlabcentral/fileexchange/22411 Electronic Stability Control ]
+** [http://www.youtube.com/watch?v=N8Uflr-UcS8 RC Car ]
+** [http://www.youtube.com/watch?v=7XKCJPQowi8 4 Wheel Steering ]
+** Self Parking Car 
+* Motorcycle 
+** [http://www.youtube.com/watch?v=f_4RFyHtIl8 NXT Bicycle ]
+** [http://www.youtube.com/watch?v=OAukogqS_EU Motorcycle ]
+** [http://www.youtube.com/watch?v=qRuc3zYbX3I Technic Bike ]
+* Acrobot 
+** [http://www.youtube.com/watch?v=yPzkIH5oEzg Gymnast ]
+* Ball and Plate 
+** [http://robotics.benedettelli.com/ballandplate.htm NXT Ball and Plate ]
+* Rubik Cube Solver 
+** [http://www.youtube.com/watch?v=3QOvEG27Gt4 Danny's Rubik Cube Solver ]
+** [http://www.youtube.com/watch?v=rzio92VYUIQ&feature=related Danny's Rubik Cube Solver - faster ]
+* Biped 
+** [http://www.youtube.com/watch?v=jrvXXoOpPQc AT ST Biped ]
+** [http://www.youtube.com/watch?v=oHf0QiIUleU&feature=related NXT Biped Walker ]
