@@ -40,6 +40,7 @@
 ** [http://inkscape.org/ Inkscape]
 * Graphs and Charts
 ** [http://www.yworks.com/en/products_yed_about.html yEd]
+** [https://www.lucidchart.com/ Lucid Charts]
 * Grammar
 ** [http://www.stylewriter-usa.com/stylewriter-free-download.php StyleWriter: Plain English Manuscript Editing Software for MS-WORD] 
 ** [http://www.whitesmoke.com/ WhiteSmoke - English Grammar Checker Software] 
