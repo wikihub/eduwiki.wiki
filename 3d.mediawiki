@@ -1,0 +1,101 @@
+= 3D Graphics =
+* [http://www.vrvis.at/ vrvis]
+* [http://www.cgal.org/ CGAL - Computational Geometry Algorithms Library] 
+* [http://aeonvirtual.com/ Aeon Virtual - Real-time Interactive Virtual Reality] 
+* [http://www.itisim.com/simulationx/industries/automotive.html Automotive] 
+* [http://3d-synthesis.com/tutorials/Cars_Animation_Tutorial.pdf Cars_Animation_Tutorial.pdf (application/pdf Object)] 
+* [http://www.graphicall.org/builds/ GraphicAll.org] 
+* [http://www.algoryx.se/ Home | www.algoryx.se] 
+* [http://codrt.free.fr/allardj/pub/2011/ACF11a/ Implicit FEM and Fluid Coupling on GPU for Interactive Multiphysics Simulation] 
+* [http://opensimulator.sourceforge.net/ OpenSim: An Open 3D Robotics Simulator] 
+* [http://www.cs.okstate.edu/~bem/Project2/index.html Physical Modeling with Computer Graphics :: Introduction] 
+* [http://www.matthiasmueller.info/realtimephysics/ Real Time Physics] 
+* [http://www.tutorialsforblender3d.com/Game_Engine/Vehicle/Vehicle_2.html Vehicle Wrapper Car Setup (a Blender game engine tutorial): Steps 1-3] 
+* [http://www.youtube.com/watch?v=tY5iP0BzNew&NR=1 YouTube - Jeep Wrangler off-road 3d animation. Sketchup sketchyphysics twilightrender] 
+* [http://www.youtube.com/watch?v=71NlDJlA9S0&feature=related YouTube - Sketchyphysics Car Tutorial] 
+* [http://ontarget.mihanblog.com/post/1 آموزش شبیه ساز پرواز و پدافند سام - اشنایی با پدافند سام 2] 
+* [http://saba.kntu.ac.ir/eecd/ecourses/robotics/Aras%20Robosim/index.htm صفحه دروس] 
+* [http://3dp.blogfa.com/ عکاسی سه بعدی]
+
+== Games ==
+* [http://www.proflightsimulator.com/ ProFlightSimulator® - The Most Realistic Airplane Flight Simulator Games Download] 
+* [http://wiki.python.org/moin/PythonGameLibraries PythonGameLibraries - PythonInfo Wiki] 
+
+== UDK ==
+* [http://staffweb.worc.ac.uk/DrC/Courses%202011-12/COMP3132/3132Home.htm New Page 1] 
+
+== Unity3D ==
+* [http://www.edy.es/dev/vehicle-physics/live-demo/ Edy’s Vehicle Physics live demo]
+
+== WebGL ==
+* [http://html5gameengines.com/ HTML5 game engines – free directory of html5 game engines, frameworks and libraries] 
+* [http://granular.cs.umu.se/browserphysics/ Browser Physics] 
+* [http://www.senchalabs.org/philogl/ PhiloGL: A WebGL Framework for Data Visualization, Creative Coding and Game Development] 
+* [http://www.x3dom.org/ X3DOM - home] 
+* [http://www.webgl.com/2012/03/webgl-game-demo-cubicvr-physics-vehicle/ WebGL Game Demo – CubicVR Physics Vehicle] 
+* [http://www.youtube.com/watch?feature=endscreen&NR=1&v=KxylQ3W2iqE HTML5 Games with Rob Hawkes of Mozilla - YouTube] 
+* [http://web.chemdoodle.com/ ChemDoodle Web Components | HTML5 Chemistry] 
+* [http://www.learnopengles.com/webgl-lesson-one-getting-started/ WebGL Lesson One: Getting Started | Learn OpenGL ES] 
+* [http://www.learnopengles.com/ Learn OpenGL ES] 
+* [http://weblog.benjaminsommer.com/blog/2012/05/13/comparison-of-webgl-framework-apis/ Comparison of WebGL Framework APIs | Benjamin Sommer Weblog] 
+* [http://www.webgl.com/ WebGL: All about OpenGL ES 2.0 for the Web] 
+* [http://granular.cs.umu.se/browserphysics/ Browser Physics]
+
+=== Three.js ===
+* [http://jeromeetienne.github.com/tquery/docs/ Class Index | tQuery library] 
+* [http://learningthreejs.com/blog/2012/06/05/3d-physics-with-three-js-and-physijs/ Learning Three.js: 3D Physics With Three.js and Physijs] 
+* [http://learningthreejs.com/ Learning Three.js]
+
+== Printer ==
+* [http://www.shapeways.com/ Customize and create 3D printed products. Welcome to the Future of Stuff.] 
+
+== Blender ==
+* [http://bulletphysics.org/Bullet/phpBB3/ Physics Simulation Forum • Index page] 
+* [http://cuttingedgetech.wordpress.com/2009/02/26/blender-car-engine/ Blender Game Engine « The Cutting Edge Tech Blog] 
+* [http://www.youtube.com/watch?v=VNjL7UrpNuQ&feature=plcp How To Make A Car Game In Blender 2.6 HD - YouTube] 
+* [http://cgcookie.com/blender/2011/01/18/rigging_car_wheels/ Rigging Automatic Car Wheels | Blender Cookie] 
+* [http://www.blenderguru.com/ Blender Guru | High Quality Blender Tutorials] 
+* [http://blog.mikepan.com/blender-vehicle-physics-tutorial/ Blender vehicle physics tutorial // mike's digital anthology] 
+* [http://www.tutorialsforblender3d.com/ Tutorials for Blender 3D and the Blender 3D Game Engine] 
+
+== Simulation ==
+* [http://www.rigsofrods.com/content/?s=1a66aa75e798e46e5806deef4120e9ee Official Rigs of Rods Forum - Rigs of Rods] 
+* [http://www.templetons.com/brad/robocars/simulator.html Robotic Driving Simulator] 
+
+== Physics ==
+* [http://bulletphysics.org/wordpress/ Game Physics Simulation] 
+* [http://bulletphysics.com/Bullet/BulletFull/ Bullet Collision Detection & Physics Library: Bullet Documentation] 
+* [http://schteppe.github.com/ammo.js-demos/ schteppe/ammo.js-demos @ GitHub] 
+* [http://www.bulletphysics.com/ftp/pub/test/physics/Bullet_User_Manual.pdf Bullet_User_Manual.pdf] 
+
+=== Collision ===
+* [http://www.codezealot.org/archives/180 EPA (Expanding Polytope Algorithm) | Code Zealot] 
+* [http://realtimecollisiondetection.net/pubs/ realtimecollisiondetection.net]
+* [http://www.cs.ox.ac.uk/people/stephen.cameron/distances/ Computing the Distance between Objects] 
+* [http://www.96methods.com/2012/01/three-js-simple-collision-detection/ Three.js: Simple Collision Detection | 96methods] 
+* [http://ode-wiki.org/wiki/index.php?title=Manual:_Collision_Detection#Collision_Detection_Functions Manual: Collision Detection - ODE Wiki] 
+* [http://www.geom.uiuc.edu/software/cglist/welcome.html Directory of Computational Geometry Software] 
+* [http://www.cgal.org/ CGAL - Computational Geometry Algorithms Library] 
+* [http://www.tsarevitch.org/ozcollide/ OZCollide - collision detection library] 
+* [http://www.euclideanspace.com/threed/animation/collisiondetect/index.htm 3D Theory - Collision Detect - Martin Baker] 
+* [http://http.developer.nvidia.com/GPUGems3/gpugems3_ch33.html GPU Gems 3 - Chapter 33. LCP Algorithms for Collision Detection Using CUDA] 
+* [http://solid.sourceforge.net/ SOLID - Software Library for Interference Detection] 
+* [http://realtimecollisiondetection.net/books/rtcd/toc/ realtimecollisiondetection.net] 
+* [http://2ch.so/sci/src/real_time_collision_detection.pdf 2ch.so/sci/src/real_time_collision_detection.pdf] 
+* [http://www.realtimerendering.com/#colldet Real-Time Rendering Resources] 
+* [http://gamma.cs.unc.edu/research/collision/ Collision Detection and Proximity Queries - GAMMA UNC]
+
+== HTML5 ==
+* [http://www.html5rocks.com/en/features/graphics Graphics - HTML5 Rocks] 
+* [http://www.html5gamedevs.com/ HTML5 Game Development] 
+
+== Javascript ==
+* [http://dailyjs.com/tags.html DailyJS: Tags] 
+* [http://raphaeljs.com/ Raphaël—JavaScript Library] 
+
+== Python ==
+* [http://www.vpython.org/ VPython] 
+* [http://www.vtk.org/ VTK - The Visualization Toolkit] 
+
+== Java ==
+* [http://www3.math.tu-berlin.de/jreality/index.php jReality]
