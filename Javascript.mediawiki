@@ -1,0 +1,6 @@
+* [http://overapi.com/ overAPI]
+
+= Computation =
+* [http://www.numericjs.com/ Numeric JS]
+* [http://sylvester.jcoglan.com/ Sylvester]
+* [http://code.google.com/p/closure-library/ Closure]
