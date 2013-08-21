@@ -1,0 +1,62 @@
+= TeX Distributions =
+* [http://miktex.org/  MikTeX ]
+* [http://wiki.contextgarden.net/Main_Page  ConTeXt ]
+* [http://tug.org/protext/  proTeXt ]
+
+= User Guide =
+* [http://www.ctan.org/tex-archive/info/lshort/english/lshort.pdf  The not so short introduction ]
+* [http://amath.colorado.edu/documentation/LaTeX/Symbols.pdf  LaTeX symbols ]
+
+= Editors =
+* [http://www.emacswiki.org/emacs/CategoryTex Emacs]
+* [http://texlipse.sourceforge.net/ LaTeX for Eclipse]
+* [http://www.barik.net/archive/2012/07/18/154432/ GNU Emacs and SumatraPDF]
+* [http://www.xm1math.net/texmaker/ TeXMaker ]
+* [http://www.bakoma-tex.com/  BaKoMa ]
+* [http://www.texmacs.org/tmweb/home/welcome.en.html TeXmacs]
+* [http://www.latexeditor.org/  LEd ]
+* [http://www.texniccenter.org/ TeXnicCenter ]
+* [http://www.textpad.com/ Textpad ]
+* [http://code.google.com/p/texworks/ TeXworks ]
+* [http://www.winedt.com/ WinEdit ]
+* [http://www.lyx.org/  LyX ]
+
+
+== Online ==
+* [http://docs.latexlab.org/ LaTeX Lab]
+* [http://www.texify.com/ Texify ]
+
+= Resources =
+* [http://www.ctan.org/ CTAN ]
+* [http://tug.org/ TeX Users Group ]
+* [http://texblog.net/ TeXblog ]
+* [http://www.mitchr.me/SS/refc/media/refc_latex.pdf LaTeX reference card]
+
+= Collaborative Writing =
+* [https://www.writelatex.com/ writeLaTeX]
+* [http://www.scribtex.com/ ScribTeX ]
+* [http://docs.latexlab.org/ LaTeX Lab ]
+* [http://tex.uncg.edu/login.php SpartanTeX ]
+* [http://sciencesoft.at/latex/flatex.gsp?lang=en ScienceSoft ]
+* [https://www.sharelatex.com/ ShareLaTeX]
+
+= Packages =
+* [http://bitbucket.org/rivanvx/beamer/wiki/Home Beamer ]
+* [http://www.texample.net/tikz/examples Tikz ]
+* [http://xepersian.berlios.de/ XePersian ]
+* [http://fa.parsilatex.wikia.com/wiki/صفحهٔ_اصلی ParsiLaTeX ]
+* [http://www.cs.cornell.edu/info/people/raman/aster/demo.html ASTER ]
+
+= Bibliography =
+* [http://www.qiqqa.com/ Qiqqa]
+* [http://jabref.sourceforge.net/ JabRef ]
+* [http://www.mendeley.com/ Mendeley ]
+* [http://www.zotero.org/ Zotero ]
+
+= Showcases =
+* [http://www.tug.org/texshowcase/ TeX Showcase ]
+* [http://www.tug.org/xetexshowcase XeTeX Showcase ]
+
+= People =
+* [http://www-cs-faculty.stanford.edu/~uno/ Donald e. Knuth ]
+* [http://scpd.stanford.edu/knuth/index.jsp Musings ]
