@@ -1,0 +1,111 @@
+= Resume =
+* [http://www.lifehack.org/articles/work/10-words-avoid-your-resume.html 10 Words to Avoid on Your Resume]
+
+= Job Search =
+* [http://cdev.concordia.ca/documents/ResourceCentres/JobHunting.pdf Mastering Job Search Skills]
+* [http://cdev.concordia.ca/documents/ResourceCentres/LabourMarketTrends.pdf Exploring and Tracking Labour Market Trends]
+* [http://cdev.concordia.ca/documents/ResourceCentres/ResearchEmployer.pdf Researching the Employer]
+* [http://cdev.concordia.ca/documents/ResourceCentres/GradUndergradAdmissions.pdf Graduate or Undergraduate Admissions]
+* [http://cdev.concordia.ca/documents/ResourceCentres/StudyAbroad.pdf Study Abroad, Distance and Co-op, Virtual and Continuing Education]
+
+= Interview =
+* [http://www.amazon.com/gp/product/B000WDSEMG/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000WDSEMG&linkCode=as2&tag=montrpersi-20 Fearless Interviwing]
+* [http://www.amazon.ca/Nail-Job-Interview-Dynamite-Questions/dp/1570232652/ref=sr_1_2?ie=UTF8&qid=1352066165&sr=8-2 Nail the Job Interview!: 101 Dynamite Answers to Interview Questions]
+* [http://www.amazon.com/gp/product/B001PR21Z4/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B001PR21Z4&linkCode=as2&tag=montrpersi-20 The Complete Q&A Job Interview Book]
+* [http://www.amazon.ca/Haldanes-Answers-Tough-Interview-Questions/dp/1570231117/ref=sr_1_1?s=books&ie=UTF8&qid=1352066911&sr=1-1 Haldane's Best Answers to Tough Interview Questions]
+* [http://www.amazon.com/gp/product/1741141885/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=1741141885&linkCode=as2&tag=montrpersi-20 Interview Skills That Win the Job: Simple Techniques for Answering All the Tough Questions]
+* [http://www.amazon.com/gp/product/B000QCS9CI/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000QCS9CI&linkCode=as2&tag=montrpersi-20 201 Best Questions To Ask On Your Interview]
+* [http://www.amazon.ca/201-Killer-Cover-Letters-CD-ROM/dp/0071413294/ref=sr_1_2?ie=UTF8&qid=1352068478&sr=8-2 201 Killer Cover Letters]
+* [http://www.amazon.ca/Vault-Guide-Resumes-Letters-Interviewing/dp/158131258X/ref=sr_1_1?ie=UTF8&qid=1352069041&sr=8-1 Vault Guide to Resumes, Cover Letters & Interviewing: Master the Three Keys to a Fruitful Job Search]
+* [http://www.amazon.com/gp/product/B000VRJHIS/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000VRJHIS&linkCode=as2&tag=montrpersi-20 Winning the Interview Game: Everything You Need to Know to Land the Job]
+
+= Salary =
+* [http://monsterca.salary.com/CanadaSalaryWizard/LayoutScripts/Swzl_NewSearch.aspx Salary Wizard]
+* [https://apps.cra-arc.gc.ca/ebci/rhpd/handleResults.do Payroll Deductions Online Calculator]
+* [http://www.ey.com/CA/en/Services/Tax/Tax-Calculators Tax Calculator]
+* [http://www.glassdoor.ca/index.htm Glass Door]
+
+= Work Environment =
+* [http://www.amazon.com/gp/product/B0088K750W/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B0088K750W&linkCode=as2&tag=montrpersi-20 10 Things They Never Tell You When You Start Work...and Why]
+
+= Online Marketplace =
+* [http://fiverr.com/ Fiverr]
+* [http://www.topcoder.com/ TopCoder]
+* [https://www.airbnb.ca/ Airbnb]
+* [https://relayrides.com/ RelayRides]
+
+= Startups =
+* [http://www.youtube.com/watch?v=KOytubycHOg Airbnb 1]
+* [http://www.youtube.com/watch?v=VZ1fC6kAg5k Airbnb 2]
+
+= Canada =
+* [http://www.hatch.ca/Careers/default.htm Hatch] 
+* [http://www.aulactechnologies.com/ AuLac Technologies, Inc.] 
+* [http://www.hire-education.ca/ HIRE EDUCATION] 
+* [http://www.canadianresearch.org/ Canadian Research Positions. Academic, Training Jobs in Canada] 
+* [http://www.invensys.com/ Invensys PLC]
+
+== Montreal ==
+* [http://www.youtube.com/user/OpalRT YouTube - OpalRT's Channel] 
+* [http://www.opal-rt.ca/Jobs Careers Opportunities | Opal RT] 
+* [http://en.wikipedia.org/wiki/Vortex_(physics_engine) Vortex (physics engine) - Wikipedia, the free encyclopedia] 
+* [http://www.virtasim.com/ContactUs Contact Us | Virtual Simulations] 
+* [http://www.catinet.com/ CATI Training Systems]
+* [http://www.aerotekcanada.ca/locations/Canada/Quebec/Montreal.aspx#jobs Recruiting and Staffing Offices in the US and Canada- Aerotek] 
+* [http://www.esterline.com/avionicssystems/en-us/overview.aspx Aviation Electronics - Navigation Systems - CMC Electronics - Avionics Systems] 
+* [http://www.presagis.com/ Welcome | Presagis] 
+
+== Ontario ==
+* [http://www.magna.com/xchg/magna_com_careers?rdeLocaleAttr=en Careers - Careers | Magna International Inc.] 
+
+== Vancouver ==
+* [http://www.goddardconsulting.ca/index.html MATLAB and Simulink Consulting Services]
+
+== Waterloo ==
+* [http://www.opentext.com OpenText]
+* [http://www.teledynedalsa.com/ Teledyne DALSA]
+* [http://www.sandvine.com/ Sandvine]
+* [https://www.descartes.com/ Descartes]
+* [http://www.comdev.ca/ COM DEV]
+* [http://www.canadian-solar.com/ Canadian Solar]
+* [http://www.linamar.com/default.aspx Linamar]
+* [http://www.atsautomation.com/profile/careers/careers.asp Factory Automation Systems Integrator ATS - Careers]
+* [http://www.techtriangle.com/index.php Waterloo Region Economic Development - Canada's Technology Triangle - Waterloo Region Ontario, Canada]
+
+= UK =
+* [http://www.eng.ox.ac.uk/about-us/jobs Job Vacancies — Department of Engineering Science] 
+* [http://www.vandas.org/ Vandas Research and Development Group] 
+* [http://www-control.eng.cam.ac.uk/Homepage/vacancies.php University of Cambridge: Control Group] 
+* [https://edm.brookes.ac.uk/hr/hr/vacancies.do Current Job vacancies] 
+* [http://www.city.ac.uk/about/working-at-city Working at City | City University London] 
+* [http://www3.surrey.ac.uk/jobs/ Job Opportunities - University of Surrey - Guildford] 
+* [https://www.jobs.soton.ac.uk/vacancies.aspx?cat=150&type=5 Education, Research & Enterprise - Recruitment at the University of Southampton] 
+* [https://atsv7.wcn.co.uk/search_engine/jobs.cgi e-jobs search engine - University of Birmingham: Vacancy Search Results] 
+* [http://www.jobsite.co.uk/cgi-bin/advsearch?search_type=quick&location_within=10&fp_skill_include=simulink&location_include=&daysback=7 Jobsite Search Results] 
+* [http://www.jobs.ac.uk/ jobs.ac.uk - Job Search - Science, Research & Academic Vacancies in the UK and Abroad] 
+* [http://www.rdvs.co.uk/ RDVS - Electrical & electronic vehicle systems engineering services] 
+* [https://sjobs.brassring.com/1033/ASP/TG/cim_jobdetail.asp?SID=%5E_slp_rhc_DEKDW9v9NV8P_slp_rhc_WzI4hyGz0fpyd7ZSM8v8A4AsFIMw6XDRQa9_slp_rhc_XLSw==&jobId=765947&type=search&JobReqLang=1&recordstart=1&JobSiteId=5103&JobSiteInfo=765947_5103&GQId=0 Eaton Corporation - Job details] 
+* [http://www.pi-innovo.com/products/openecu OpenECU Modules - Pi Innovo]
+
+= Switzerland =
+* [http://www.ee.ethz.ch/en/general-informations/open-positions.html ETH - D-ITET – General informations – Open Positions]
+
+= US =
+* [http://www.etas.com/en/ ETAS - Integrated tools and solutions for the development and maintenance of embedded systems] 
+* [http://www.simuquest.com/ SimuQuest] 
+* [http://www.reactive-systems.com/ Software Testing and Validation with Reactis] 
+* [http://www.ptc.com/ PTC - PLM Software – Product Lifecycle Management Software] 
+* [http://www.mscsoftware.com/ MSC Software Corporation] 
+* [http://www.iav.com/us Home (United States) | IAV – Automotive Engineering] 
+* [http://www.adaptics.com/ Welcome to www.adaptics.com]
+
+= Japan =
+== Toyota ==
+* [http://www.cs.cmu.edu/~svc/talks/20070827-kapinski.html James Kapinski:Ellipsoidal Techniques for Reachable Set Estimation] 
+* [http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/k/Kapinski:James.html DBLP: James Kapinski] 
+* [http://www.engin.umich.edu/research/controls/winter05/Butts.html U of M College of Engineering Control Seminar Series] 
+* [http://www.engin.umich.edu/newscenter/pubs/engineer/10S/womenineng/sun.html Jing Sun | Michigan Engineering] 
+* [http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.6.9681 CiteSeerX — On Systematic Simulation of Open Continuous Systems] 
+* [http://www.ttic.edu/faculty.php TTIC Faculty] 
+* [http://www.toyotanewsroom.com/ Toyota | Home]
+* [http://ttiweb.toyota-ti.ac.jp/ Toyota Technical Institute]
