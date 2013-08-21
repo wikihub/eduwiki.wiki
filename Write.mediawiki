@@ -51,5 +51,4 @@
 * [http://www.mendeley.com/ Mendeley]
 * [http://www.bibsonomy.org/ Bibsonomy]
 * [http://www.citeulike.org CiteULike]
-* [http://www.dblp.org/search/ DBLP]
-* [http://academic.research.microsoft.com/ Microsoft Academic Search]
+* [http://calibre-ebook.com/ Calibre - ebook manager]
