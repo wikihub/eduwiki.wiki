@@ -1,6 +1,7 @@
 * [http://mindstorms.lego.com/en-us/default.aspx LEGO MINDSTORMS]
 
-= [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=rcx RCX ] =
+= RCX =
+* [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=rcx LEGO Mindstorms RCX]
 * [http://en.wikipedia.org/wiki/Lego_Mindstorms Software ]
 ** [http://www.ibiblio.org/pub/linux/docs/HOWTO/other-formats/pdf/Lego.pdf Linux Tools ]
 ** [http://www.faqs.org/docs/Linux-mini/Lego.html Linux Mini HOWTO ]
@@ -8,7 +9,8 @@
 ** [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=camera Camera ]
 ** [http://www.lego.com/eng/education/mindstorms/home.asp?pagename=input Sensors ]
 
-= [http://mindstorms.lego.com/en-us/history/default.aspx NXT ] =
+= NXT =
+* [http://mindstorms.lego.com/en-us/history/default.aspx LEGO Mindstorms NXT]
 * [http://cache.lego.com/upload/contentTemplating/Mindstorms2SupportFilesDownloads/otherfiles/download8CFD37F17F7EFCDC412AE7CEBF245C6A.zip Hardware ]
 ** Sensors
 *** [http://www.hitechnic.com/products HiTechnic ]
