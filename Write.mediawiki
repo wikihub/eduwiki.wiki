@@ -1,0 +1,50 @@
+= Writing Guides =
+* [http://www.ece.ucsb.edu/~hespanha/published/writingpapers.pdf Writing a Control Paper]
+* [http://www-mech.eng.cam.ac.uk/mmd/ashby-paper-V6.pdf How to Write a Paper]
+* [http://faculty.chicagobooth.edu/john.cochrane/research/papers/phd_paper_writing.pdf Writing Tips for PhD Students]
+* [http://infolab.stanford.edu/~widom/paper-writing.html Tips for Writing Technical Papers]
+* [http://homepages.rpi.edu/~holguj2/CIVL2030/How_to_write_search/How_to_write_a_good_technical_report.pdf How to Write a Good Technical Report]
+* [http://www.fke.utm.my/blog/wp-content/uploads/2011/03/How-to-Write-Good-Technical-Papers-Prof-Marzuki.pdf How to Write Good Technical Papers]
+* [http://www.ics.uci.edu/~rickl/courses/ics-h197/technical-write-slitex.pdf How to Write a Successful Technical Paper]
+* [http://inside.mines.edu/~mmyoung/phgn471/WrttnPsntatn.pdf How to Write a Technical Paper]
+* [http://www.mhhe.com/mayfieldpub/tsw/home.htm Mayfield Handbook of Technical and Scientific Writing]
+*[http://www.cas.mcmaster.ca/~nedialk/COURSES/3I03/node6.html Communication Skills]
+
+= Literate Programming =
+* [http://www.literateprogramming.com/ Literate Programming]
+* [http://andyic.org/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution]
+* [http://www.youtube.com/watch?v=Av0PQDVTP4A Literate programming in the large]
+* [http://axiom-developer.org/axiom-website/litprog.html Literate programming example]
+* [http://daly.axiom-developer.org/ Timothy Daly]
+* [http://www.engr.mun.ca/~dpeters/7893/Notes/presentations/LiterateProgramming.pdf Literate Programming]
+
+= Writing Reproducible Papers =
+* [http://ivory.idyll.org/blog/replication-i.html Replication]
+* [http://207.245.165.89/applied-research/ncsa/8-an-overview-of-3d-data-content-file-formats-and-viewers.pdf 3D Data]
+
+= Coding Standards = 
+* [http://www.gnu.org/prep/standards/standards.html GNU C]
+* [http://gcc.gnu.org/wiki/CppConventions GCC C++]
+* [http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml  Google C++]
+* [http://www.dmoz.org/Computers/Programming/Languages/Java/Coding_Standards/ Java]
+* [http://www.python.org/dev/peps/pep-0008/ Python]
+
+= Tools = 
+* [[LaTeX | LaTeX]]
+* [http://docutils.sourceforge.net/ Docutils]
+* [http://sphinx-doc.org/ Sphinx]
+* [http://johnmacfarlane.net/pandoc/ Pandoc]
+* [http://www.yworks.com/en/products_yed_about.html yEd]
+* Grammar
+** [http://www.stylewriter-usa.com/stylewriter-free-download.php FREE STYLEWRITER DOWNLOAD : Dowload StyleWriter software for free : Plain English Manuscript Editing Software for MS-WORD] 
+** [http://www.whitesmoke.com/ English Grammar Checker Software | WhiteSmoke] 
+** [http://www.mywritertools.com/ myWriterTools - Essential writing and editing software] 
+** [http://www.englishsoftware.org/ Professional Grammar Check & Writing Tool - English Software] 
+
+= Reference Management =
+* [http://www.qiqqa.com/ Qiqqa]
+* [http://www.mendeley.com/ Mendeley]
+* [http://www.bibsonomy.org/ Bibsonomy]
+* [http://www.citeulike.org CiteULike]
+* [http://www.dblp.org/search/ DBLP]
+* [http://academic.research.microsoft.com/ Microsoft Academic Search]
