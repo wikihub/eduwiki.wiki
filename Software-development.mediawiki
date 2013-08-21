@@ -1,0 +1,27 @@
+* [http://www.stepanovpapers.com/ Collection of Alex Stepanov's papers]
+
+= Agile Development =
+* [http://www.objectmentor.com/index.html Object Mentor]
+
+= Literate Programming =
+* [http://wiki.mechatronics3d.com/index.php?title=Software#Literate_Programming Literate Programming]
+* [https://www.youtube.com/watch?v=Av0PQDVTP4A Literate Programming in the Large]
+* [http://www.literateprogramming.com/ Literate Programming]
+* [http://aichrist.tumblr.com/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution]
+* [http://www.youtube.com/watch?v=Av0PQDVTP4A Literate programming in the large]
+* [http://axiom-developer.org/axiom-website/litprog.html Literate programming example]
+* [http://daly.axiom-developer.org/ Timothy Daly]
+* [http://www.engr.mun.ca/~dpeters/7893/Notes/presentations/LiterateProgramming.pdf Literate Programming]
+
+= Version Control =
+* [http://git-scm.com/book Pro Git]
+* [http://indefero.net/ Indefero]
+* [http://gitlabhq.com/ GitLab]
+* [http://www.assembla.com Assembla]
+* [http://getgitorious.com/ Gitorious]
+* [https://bitbucket.org/ Bitbucket]
+
+= Source Code Editor =
+* [http://www.emacswiki.org/ Emacs]
+* [http://www.eclipse.org/ Eclipse]
+* [http://notepad-plus-plus.org Notepad++]
