@@ -1,5 +1,6 @@
 * [[Learn]]
 * [[Read]]
+* [[Watch]]
 * [[Research]]
 * [[Build]]
 * [[Code]]
