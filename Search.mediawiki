@@ -1,0 +1,4 @@
+= Search Tools =
+* [http://scholar.google.ca/ Google Scholar]
+* [http://www.dblp.org/search/ DBLP]
+* [http://academic.research.microsoft.com/ Microsoft Academic Search]
