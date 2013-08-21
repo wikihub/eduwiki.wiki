@@ -1,0 +1,27 @@
+* [http://www.sagemath.org/ Sage]
+* [http://www.sagemath.org/doc/tutorial/sagetex.html SageTeX]
+* [https://cloud.sagemath.com/ The Sagemath Cloud]
+
+= People =
+* [http://buzzard.ups.edu Rob Beezer]
+* [http://modular.math.washington.edu/ William A. Stein]
+
+= Resources =
+* [http://pirsa.org/11050014 Adding Spice to Your Research with Sage: Open Source Software for Mathematics]
+* [http://buzzard.ups.edu/talks.html Buzzard]
+* [http://modular.math.washington.edu/books/sagebook/sagebook.pdf Sage for Power Users]
+* [http://goo.gl/3TMxU SageTeX Tutorial]
+* [http://wiki.sagemath.org/education1 Sage Education 1]
+* [http://wiki.sagemath.org/education2 Sage Education 2]
+* [http://wiki.sagemath.org/education3 Sage Education 3]
+* [http://wiki.sagemath.org/education4 Sage Education 4]
+* [http://wiki.sagemath.org/education5 Sage Education 5]
+* [http://wiki.sagemath.org/Workshops Workshops]
+* [http://ask.sagemath.org/questions/ Ask Sage]
+* [http://linear.pugetsound.edu/html/fcla.html A First Course in Linear Algebra]
+* [http://linear.ups.edu/version3/scla/scla.html A Second Course in Linear Algebra]
+* [http://utmost.aimath.org/ Open Software and Textbooks]
+* [http://buzzard.ups.edu/ Sage Cell Server]
+* [http://www.sagemath.org/doc/thematic_tutorials/ Thematic Tutorials]
+* [http://www.sagemath.org/doc/developer/ Developer's guide]
+* [http://thales.math.uqam.ca/~saliola/sage/MiniCourse/ MiniCourse]
