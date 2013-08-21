@@ -8,9 +8,11 @@
 * [http://amath.colorado.edu/documentation/LaTeX/Symbols.pdf  LaTeX symbols ]
 
 = Editors =
-* [http://www.emacswiki.org/emacs/CategoryTex Emacs]
+* Emacs
+** [http://www.emacswiki.org/emacs/CategoryTex Emacs and TeX]
+** [http://vgoulet.act.ulaval.ca/en/emacs/windows Emacs for Windows]
+** [http://www.barik.net/archive/2012/07/18/154432/ GNU Emacs and SumatraPDF]
 * [http://texlipse.sourceforge.net/ LaTeX for Eclipse]
-* [http://www.barik.net/archive/2012/07/18/154432/ GNU Emacs and SumatraPDF]
 * [http://www.xm1math.net/texmaker/ TeXMaker ]
 * [http://www.bakoma-tex.com/  BaKoMa ]
 * [http://www.texmacs.org/tmweb/home/welcome.en.html TeXmacs]
