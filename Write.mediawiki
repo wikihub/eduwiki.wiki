@@ -30,11 +30,15 @@
 * [http://www.python.org/dev/peps/pep-0008/ Python]
 
 = Tools = 
-* [[LaTeX | LaTeX]]
-* [http://docutils.sourceforge.net/ Docutils]
-* [http://sphinx-doc.org/ Sphinx]
-* [http://johnmacfarlane.net/pandoc/ Pandoc]
-* [http://www.yworks.com/en/products_yed_about.html yEd]
+* Word Processing
+** [[LaTeX | LaTeX]]
+** [http://docutils.sourceforge.net/ Docutils]
+** [http://sphinx-doc.org/ Sphinx]
+** [http://johnmacfarlane.net/pandoc/ Pandoc]
+* Image Editors
+** [http://www.gimp.org/ GIMP]
+** [http://inkscape.org/ Inkscape]
+** [http://www.yworks.com/en/products_yed_about.html yEd]
 * Grammar
 ** [http://www.stylewriter-usa.com/stylewriter-free-download.php FREE STYLEWRITER DOWNLOAD : Dowload StyleWriter software for free : Plain English Manuscript Editing Software for MS-WORD] 
 ** [http://www.whitesmoke.com/ English Grammar Checker Software | WhiteSmoke] 
