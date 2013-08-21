@@ -1,0 +1,36 @@
+* [http://cython.org/ Cython]
+* [http://www.jython.org/ Jython]
+
+= People =
+* [http://pydanny.com/ PyDanny]
+
+= Packages =
+* [http://code.google.com/p/mpmath/ mpMath]
+
+= Web =
+* [https://www.djangoproject.com/ Django]
+* [http://pinaxproject.com/ Pinax]
+* [http://kivy.org/#home Kivy]
+* [http://pyjs.org/ pypj]
+* [http://docs.python.org/2/howto/webservers.html  How to use Python in the Web]
+* [http://wiki.python.org/moin/WebProgramming Web Programming]
+* [http://ipython.org/ iPython]
+** [http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html HTML Notebook]
+** [http://ivory.idyll.org/blog/teaching-with-ipynb-2.html Teaching with ipnb]
+** [http://www.randalolson.com/2012/05/12/a-short-demo-on-how-to-use-ipython-notebook-as-a-research-notebook/ Randal Olson]
+** [http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html Blogging with iPython Notebook]
+** [http://kparal.wordpress.com/2012/02/09/ipython-gui/ iPython GUI]
+** [http://dgowers-tech.livejournal.com/8493.html iPython GUI]
+** [http://www.youtube.com/watch?v=2G5YTlheCbw iPython in Depth]
+** [http://www.tornadoweb.org/ Tornado Web Server]
+** [http://www.zeromq.org/ 0MQ]
+** [https://github.com/pleabargain/ipynb_notebooks ipynb Notebooks]
+
+= Learning =
+* [http://www.codecademy.com/tracks/python Codecademy]
+* [http://jwork.org/learn/doc/doku.php?id=python:start jLearn]
+* [http://www.vogella.com/articles/Python/article.html#python Vogella]
+* [http://www.enthought.com/ Enthought]
+* [http://openbookproject.net/thinkcs/python/english3e/ How to Think Like a Computer Scientist]
+* [http://www.pythontutor.com/ Python Tutor]
+* [http://overapi.com/ overAPI]
