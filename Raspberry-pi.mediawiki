@@ -1,0 +1,5 @@
+* [http://www.raspberrypi.org/ Raspberry Pi Official Website]
+* [http://www.modmypi.com/ MODMYPI]
+* [http://htpcbuild.com/hardware/standalone-htpc-build/raspberry-pi-htpc/ Raspberry Pi HTPC]
+* [http://wiki.xbmc.org/index.php?title=Raspberry_Pi XBMC]
+* [http://xbian.org/ XBian]
