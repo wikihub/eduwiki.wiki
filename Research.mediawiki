@@ -1,0 +1,2 @@
+= Research Tips =
+* [http://www.cs.cmu.edu/~mleone/how-to.html Collective advice on research and writing]
