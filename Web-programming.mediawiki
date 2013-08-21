@@ -1,0 +1,144 @@
+= HTML5 =
+* [https://speakerdeck.com/zcbenz/node-webkit-app-runtime-based-on-chromium-and-node-dot-js Node-Webkit]
+* [https://github.com/subtleGradient/Appify-UI Appify UI]
+
+== Native Client ==
+* [http://www.theregister.co.uk/2011/09/12/google_native_client_from_all_sides/page1.html Google Native Client from All Sides]
+* [http://www.extremetech.com/computing/96641-what-is-google-chromes-native-client What is Google Chrome's Native Client?]
+
+== Courses ==
+* [http://www.youtube.com/playlist?list=PL290A4D2398C97186 HTML5 Game Development Series]
+* [https://www.udacity.com/course/cs255 HTML5 Game Development]
+
+= PHP =
+* [http://www.yiiframework.com/ Yii]
+
+= Javascript =
+* [http://codemirror.net/ CodeMirror]
+
+= Cloud Computing =
+* [http://blogs.citrix.com/2012/11/26/xenclient-cto-series-intelligent-desktop-virtualization-as-an-enabler-for-next-generation-computing-experience-part-3/ XenClient]
+* [http://blogs.citrix.com/2008/06/03/do-you-want-citrix-xenapp-to-run-windows-apps-on-the-iphone/ XenApp]
+* [http://support.citrix.com/proddocs/topic/receiver-html5-10/receiver-html5-ux.html Receiver for HTML5]
+* [http://blog.chromium.org/2012/03/meet-web-platform-again-for-first-time.html Meet the Web Platform]
+* [http://arstechnica.com/business/2012/03/html5-roundup-access-a-virtualized-desktop-from-your-browser-with-vmware/ VMWare]
+
+= Web Programming =
+* [https://www.djangoproject.com/ django]
+
+= WordPress =
+* [http://wordpress.com/ WordPress.com]
+* [http://wordpress.org/ WordPress.org]
+== WordPress Apps ==
+* [https://www.uppsite.com/ UppSite]
+* [http://appifywp.com/ AppifyWP]
+* [http://www.apps-builder.com/en/home Apps Builder]
+* [http://www.appsgeyser.com/ Apps Geyser]
+* [http://www.bravenewcode.com/product/wptouch-pro/ WPtouch]
+* [http://www.appify.com/ Appify]
+* [http://apps.gagalabs.com/appify gagaLabs Appify]
+
+= Math =
+* [http://www.mathjax.org/ www.mathjax.org]
+* [http://tex.stackexchange.com/questions/44486/pixel-perfect-vertical-alignment-of-image-rendered-tex-snippets/45621#45621 html - Pixel-perfect vertical alignment of image-rendered TeX snippets? - TeX - LaTeX - Stack Exchange] 
+* [http://www.myphysicslab.com/web_math.html MyPhysicsLab – Displaying Math in HTML] 
+* [http://sixthform.info/steve/wordpress/?p=233 Using LaTeX in WordPress » Online LaTeX Update] 
+* [http://andyic.org/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution] 
+* [http://www1.chapman.edu/~jipsen/svg/asciisvg.html ASCIIsvg: Homepage] 
+* [http://www1.chapman.edu/~jipsen/mathml/asciimath.html ASCIIMathML: Math on the web for everyone]
+* [http://tex.stackexchange.com/questions/44486/pixel-perfect-vertical-alignment-of-image-rendered-tex-snippets/45621#45621 html - Pixel-perfect vertical alignment of image-rendered TeX snippets? - TeX - LaTeX - Stack Exchange] 
+* [http://sixthform.info/steve/wordpress/?p=233 Using LaTeX in WordPress » Online LaTeX Update] 
+* [http://andyic.org/post/18568090738/using-haskell-pandoc-markdown-and-mathjax-for-a aichrist : Using Haskell, Pandoc, Markdown, and Mathjax for a Brilliant Literate Programming Solution] 
+* [http://www1.chapman.edu/~jipsen/svg/asciisvg.html ASCIIsvg: Homepage]
+
+= GUI =
+* [http://en.wikipedia.org/wiki/List_of_widget_toolkits List of Widget Toolkits]
+
+= Presentation =
+* [http://prezi.com/ Prezi - The Zooming Presentation Editor] 
+* [https://github.com/Seldaek/slippy Seldaek/slippy · GitHub] 
+* [http://code.google.com/p/jessyink/ jessyink - Project Hosting on Google Code] 
+* [http://paulrouget.com/dzslides/ DZ Slides: HTML5 Slides FTW] 
+* [http://richard.milewski.org/archives/804 HTML5/CSS3 – On Beyond Powerpoint… « Shiny Pebbles…] 
+* [http://richard.milewski.org/shs Simple HTML Slides « Shiny Pebbles…] 
+* [http://think-app.appspot.com/ Think - A Free Mind Mapping Web App] 
+* [http://slides.netfools.com/ Simple HTML Slides] 
+* [https://github.com/LeaVerou/CSSS LeaVerou/CSSS · GitHub] 
+* [http://lea.verou.me/csss/sample-slideshow.html#intro CSSS: A brief introduction] 
+* [http://slides.netfools.com/downloads/PDFslides.html Slides from PDF] 
+* [http://imakewebthings.com/deck.js/ deck.js » Modern HTML Presentations] 
+* [http://code.google.com/p/html5slides/ html5slides - A Google HTML5 slide template - Google Project Hosting] 
+* [http://bartaz.github.com/impress.js/#/bored impress.js | presentation tool based on the power of CSS3 transforms and transitions in modern browsers | by Bartek Szopka @bartaz] 
+* [http://adamzap.com/random/landslide.html#slide1 Landslide] 
+* [http://lab.hakim.se/reveal-js/ reveal.js] 
+* [https://github.com/pepelsbey/shower pepelsbey/shower · GitHub] 
+* [https://github.com/technoweenie/showoff-time/downloads Downloads · technoweenie/showoff-time · GitHub] 
+* [https://github.com/nakajima/slidedown nakajima/slidedown · GitHub] 
+* [http://briancavalier.com/code/slides/#0 HTML Slide Presentation Framework] 
+* [http://www.w3.org/Talks/Tools/Slidy2/#(1) HTML Slidy2] 
+* [http://en.wikipedia.org/wiki/Web-based_slideshow Web-based slideshow - Wikipedia, the free encyclopedia] 
+* [http://meyerweb.com/eric/tools/s5/ S5: A Simple Standards-Based Slide Show System] 
+* [https://github.com/davist11/jQuery-Presentation davist11/jQuery-Presentation · GitHub] 
+* [http://markdalgleish.com/projects/fathom/ Fathom.js] 
+* [http://blog.sabaini.at/slides-latex-vs-s5 Slides: LaTeX vs S5 - peterlog]
+* [https://speakerdeck.com/ Speaker Desk]
+
+= Online Forms =
+* [http://mattnull.com/formation Formation jQuery Plugin] 
+* [http://experiments.botsko.net/tests/formbuilder/ jQuery FormBuilder Demo] 
+* [http://phpformgen.sourceforge.net/ phpFormGenerator - create professional web forms in minutes]
+
+= Document =
+* [http://jterrace.github.com/sphinxtr/singlehtml/index.html The Sphinx Thesis Resource (sphinxtr)] 
+
+= Development =
+* [http://www.bluegriffon.com/index.php?pages/MathML MathML - BlueGriffon Add-ons] 
+* [http://sketchpad.cc/ Studio Sketchpad : an open studio for creating beautiful code] 
+* [https://developer.mozilla.org/en-US/ Mozilla Developer Network] 
+* [https://developers.google.com/ Google Developers] 
+
+= Network =
+* [http://www.networkinghowtos.com/howto/configure-a-pptp-vpn-server-on-ubuntu-linux/ Configure a PPTP VPN Server on Ubuntu Linux « Networking How To's] 
+* [http://darrynvt.wordpress.com/2012/03/23/setup-l2tpipsec-vpn-ubuntu/ Setup L2TP/IPSec VPN | Ubuntu « zabomber] 
+* [http://secureyourlinux.blogspot.ca/2009/07/l2tp-vpn-without-ipsec-how-to.html Linux Security: L2TP VPN using xl2tpd] 
+* [http://scarygliders.net/2011/11/17/x11rdp-ubuntu-11-10-gnome-3-xrdp-customization-new-hotness/ X11rdp, Ubuntu 11.10, Gnome 3, xrdp customization – New Hotness! Updated! « Scarygliders] 
+* [http://www.w3networking.com/how-to-disable-icmp-redirects-in-linux-for-security-redhat-debian-ubuntu-suse/ How to Disable ICMP Redirects in Linux for security (Redhat,Debian,Ubuntu,SuSe) | Network Solution for Windows - Windows system, Linux system, Ubuntu server configuration tip] 
+* [http://alternativeto.net/software/webmin/ Webmin Alternatives and Similar Software | Popular Apps Like Webmin - AlternativeTo.net] 
+* [http://www.zentyal.org/ Zentyal - The Linux Small Business Server] 
+* [http://alternativeto.net/software/webmin/ Webmin Alternatives and Similar Software | Popular Apps Like Webmin - AlternativeTo.net] 
+* [http://www.howtogeek.com/66214/how-to-forward-ports-on-your-router/ How To Forward Ports on Your Router - How-To Geek] 
+* [http://www.youtube.com/watch?v=dC84NQqjYEc Install a Web Server on Windows 7 - Internet Information Server (IIS) - YouTube] 
+
+= Winners =
+* [http://www.webbyawards.com/webbys/current_honorees.php?media_id=96&category_id=72&season=16 Webby Honorees] 
+
+= Graphs =
+* [http://blog.ivank.net/force-based-graph-drawing-in-javascript.html » Force-based graph drawing in JavaScript] 
+* [http://thejit.org/ JavaScript InfoVis Toolkit] 
+* [http://networkx.lanl.gov/tutorial/tutorial.html#graph-generators-and-graph-operations Creating a graph — NetworkX 1.7 documentation] 
+* [http://www.yworks.com/en/products_yed_about.html yEd - Graph Editor] 
+* [http://webdesigneraid.com/html5-canvas-graphing-solutions-every-web-developers-must-know/ HTML5 Canvas Graphing Solutions Every Web Developers Must Know | Web Designer Aid] 
+
+= Javascript =
+* [http://dojotoolkit.org/ Unbeatable JavaScript Tools - The Dojo Toolkit] 
+
+= Web Apps =
+* [https://bitbucket.org/ Free source code hosting for Git and Mercurial by Bitbucket] 
+* [http://en.wikipedia.org/wiki/List_of_widget_toolkits List of widget toolkits - Wikipedia, the free encyclopedia] 
+* [http://mind-notes.appspot.com/ Mind Notes] 
+* [http://www.mirrorservice.org/sites/download.sourceforge.net/pub/sourceforge/ UK Mirror Service: sites/download.sourceforge.net/pub/sourceforge] 
+* [http://h5note.com/ HTML5 Notepad] 
+* [http://docs.latexlab.org/ LaTeX Lab - Welcome] 
+* [https://www.lucidchart.com/ Flow Chart Maker & Online Diagram Software | Lucidchart] 
+* [http://scholar.google.ca/ Google Scholar] 
+* [http://www.online-utility.org/ Online Utility - Free Online Software, Computer Programs, Computer Tools, ...] 
+* [https://zapier.com/ Integrate Your Apps · Zapier] 
+* [http://23rdworld.com/2007/03/30/how-to-make-your-mediawiki-private/ 23rd World » How To Make Your MediaWiki Private] 
+* [http://assela.pathirana.net/Mediawiki_for_personal_webs Mediawiki for personal webs - assela Pathirana] 
+* [http://www.iamdann.com/2012/04/09/move-your-brain-online-get-a-bigger-hard-drive www.iamdann.com/2012/04/09/move-your-brain-online-get-a-bigger-hard-drive] 
+* [http://www.mediawiki.org/wiki/Extension:Facebook Extension:Facebook - MediaWiki] 
+* [http://www.insidefacebook.com/2009/08/18/16-best-facebook-connect-plugins-for-your-blog-forum-wiki-or-cms/ 16 Best Facebook Connect Plugins for Your Blog, Forum, Wiki, or CMS] 
+* [http://www.joomlapolis.com/index.php?option=com_content&view=article&id=12&Itemid=2 Community Builder - Joomla Social Networking Solution] 
+* [http://www.boonex.com/dolphin www.boonex.com/dolphin] 
+* [http://www.squidoo.com/create-a-social-networking-site Create a Social Networking Site] 
+* [http://www.socialbrite.org/2010/11/19/10-beautiful-wordpress-themes-for-nonprofits/ 10 beautiful nonprofit WordPress themes | Socialbrite]
