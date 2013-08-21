@@ -15,6 +15,8 @@
 * [http://207.245.165.89/applied-research/ncsa/8-an-overview-of-3d-data-content-file-formats-and-viewers.pdf 3D Data]
 * [http://orgmode.org/worg/org-contrib/babel/uses.html#sec-6 Reproducible Research Examples in Org Mode]
 * [http://reproducibleresearch.net/index.php/RR_links Reproducible Research]
+* [http://www.emacswiki.org/cgi-bin/wiki/OrgMode Emacs Org Mode]
+
 = Coding Standards = 
 * [http://www.gnu.org/prep/standards/standards.html GNU C]
 * [http://gcc.gnu.org/wiki/CppConventions GCC C++]
