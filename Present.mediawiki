@@ -2,6 +2,11 @@
 * [http://prezi.com/ Prezi]
 * [http://www.slideshare.net/ SlideShare]
 * [https://speakerdeck.com/ Speaker Deck]
+* [http://www.projeqt.com/ Projeqt]
+
+= Apple Applications =
+* [http://www.apple.com/apps/iwork/keynote/ Keynote]
+* [http://www.haikudeck.com/ Haiku Deck]
 
 = Practice =
 * [http://www.toastmasters.org/ Toastmasters]
