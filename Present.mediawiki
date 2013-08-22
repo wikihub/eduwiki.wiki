@@ -1,5 +1,6 @@
 = Online Presentation =
 * [http://prezi.com/ Prezi]
+** [http://www.youtube.com/watch?v=Oy7JbBukR7E Prezi Tutorial]
 * [http://www.slideshare.net/ SlideShare]
 * [https://speakerdeck.com/ Speaker Deck]
 * [http://www.projeqt.com/ Projeqt]
