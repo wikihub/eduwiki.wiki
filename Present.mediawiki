@@ -5,7 +5,7 @@
 * [https://speakerdeck.com/ Speaker Deck]
 * [http://www.projeqt.com/ Projeqt]
 
-= Apple Applications =
+= iOS Apps =
 * [http://www.apple.com/apps/iwork/keynote/ Keynote]
 * [http://www.haikudeck.com/ Haiku Deck]
 
