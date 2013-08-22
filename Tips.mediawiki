@@ -1,3 +1,3 @@
 * [http://chronzz.com/persian-kb-ios-5-6/ Enable Persian keyboard on iPad without a jailbreak]
 * To display the location of a file, on a Windows machine run: where filename and on a Linux machine run: which filename .
-
+* To convert an EPS to PDF and crop the white space around the figure, you need to have [http://miktex.org/ MikTeX] installed and then use this command: ps2pdf -dEPSCrop filename.eps filename.pdf
