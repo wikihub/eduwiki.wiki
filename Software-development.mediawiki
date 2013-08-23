@@ -21,6 +21,7 @@
 * [https://bitbucket.org/ Bitbucket]
 
 = Source Code Editor =
+* [[Emacs]]
 * [http://www.emacswiki.org/ Emacs]
 * [http://www.eclipse.org/ Eclipse]
 * [http://notepad-plus-plus.org Notepad++]
