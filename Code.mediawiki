@@ -9,6 +9,7 @@
 ** [[ Python ]]
 ** [[Sage]]
 ** [[Scilab]]
+** [http://learnxinyminutes.com/ Learn X in Y minutes]
 * [[3D]]
 * [[Automotive Software]]
 * [[Numerical Computation]]
