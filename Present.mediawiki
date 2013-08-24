@@ -6,6 +6,9 @@
 * [http://www.projeqt.com/ Projeqt]
 * [https://www.bunkr.me Bunkr]
 
+= HTML5 Slides =
+* [http://html5hacks.com/blog/2013/06/17/add-narration-to-your-slide-deck-with-html5-audio/ Add Narration to Your Slide Deck With HTML5 Audio]
+
 = iOS Apps =
 * [http://www.apple.com/apps/iwork/keynote/ Keynote]
 * [http://www.haikudeck.com/ Haiku Deck]
