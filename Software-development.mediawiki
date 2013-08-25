@@ -19,6 +19,7 @@
 * [http://www.assembla.com Assembla]
 * [http://getgitorious.com/ Gitorious]
 * [https://bitbucket.org/ Bitbucket]
+* [https://launchpad.net/ Launchpad]
 
 = Source Code Editor =
 * [[Emacs]]
