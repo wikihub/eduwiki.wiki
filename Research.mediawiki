@@ -1,5 +1,6 @@
 = Research Tips =
 * [http://www.cs.cmu.edu/~mleone/how-to.html Collective advice on research and writing]
+* [http://web.engr.illinois.edu/~taoxie/advice.htm Advice Collection]
 * [http://vislab-ccom.unh.edu/~schwehr/rt/ Research Tools Course 2011]
 
 = Procrastination Tips =
