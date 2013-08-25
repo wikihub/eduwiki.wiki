@@ -1,5 +1,6 @@
 * [http://cython.org/ Cython]
 * [http://www.jython.org/ Jython]
+* [http://www.brython.info/ Brython]
 
 = People =
 * [http://pydanny.com/ PyDanny]
