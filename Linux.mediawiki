@@ -1,2 +1,3 @@
 = Tips =
 * [http://funkaoshi.com/blog/could-not-open-a-connection-to-your-authentication-agent ssh-add could not open connection to authentication agent]
+* [http://x.cygwin.com/docs/ug/using-remote-apps.html Displaying remote clients using Cygwin/X]
