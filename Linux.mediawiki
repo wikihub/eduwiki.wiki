@@ -1,0 +1,2 @@
+= Tips =
+* [http://funkaoshi.com/blog/could-not-open-a-connection-to-your-authentication-agent ssh-add could not open connection to authentication agent]
