@@ -14,6 +14,7 @@
 
 = Version Control =
 * [http://git-scm.com/book Pro Git]
+** [http://danielmiessler.com/study/git/#website Managing a Website Using git]
 * [http://indefero.net/ Indefero]
 * [http://gitlabhq.com/ GitLab]
 * [http://www.assembla.com Assembla]
