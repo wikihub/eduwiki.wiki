@@ -65,4 +65,4 @@
 * [http://scpd.stanford.edu/knuth/index.jsp Musings ]
 
 = Tips =
-* [http://tex.stackexchange.com/questions/77646/how-to-typset-the-symbol-caret-circumflex-hat How to typeset the symbol caret\circumflex\hat]
+* [http://tex.stackexchange.com/questions/77646/how-to-typset-the-symbol-caret-circumflex-hat How to typeset the caret\circumflex\hat symbol]
