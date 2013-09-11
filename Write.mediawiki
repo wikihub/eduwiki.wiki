@@ -43,6 +43,7 @@
 ** [http://www.whitesmoke.com/ WhiteSmoke - English Grammar Checker Software] 
 ** [http://www.mywritertools.com/ myWriterTools - Essential writing and editing software] 
 ** [http://www.englishsoftware.org/ Professional Grammar Check & Writing Tool - English Software] 
+* [http://phdtools.blogspot.ca/ PhDTools]
 
 = Reference Management =
 * [http://www.qiqqa.com/ Qiqqa]
