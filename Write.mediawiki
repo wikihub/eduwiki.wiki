@@ -31,6 +31,7 @@
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://johnmacfarlane.net/pandoc/ Pandoc]
+** [http://jemdoc.jaboc.net/ jemdoc]
 * Image Editors
 ** [http://www.gimp.org/ GIMP]
 ** [http://inkscape.org/ Inkscape]
