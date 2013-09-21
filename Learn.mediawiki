@@ -1,5 +1,7 @@
-= Collection of Tips =
+= Math Education =
 * [http://www.artofproblemsolving.com/Resources/index.php Art of Problem Solving]
+* [http://www.cemc.uwaterloo.ca/ CEMC]
+
 = Online Courses =
 * [http://www.eeci-institute.eu/index.php?p=GSC EECI]
 * [http://www.udemy.com/ Udemy - Academy of You] 
