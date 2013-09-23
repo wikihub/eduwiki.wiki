@@ -1,7 +1,7 @@
 = Tips =
 * [http://www.maplesoft.com/support/help/index.aspx Maple Online Help]
 * To type the dot on top of a variable, press Ctrl+Shift+'.
-* The stand alone version of Maple requires that the lsb-core and lsb-base packages to be installed on Ubuntu and Linux Mint to avoid the "unable to determine host ID" error message [http://rhlug.pileus.org/wiki/Maple Link]. I
+* The stand alone version of Maple requires that the lsb-core and lsb-base packages to be installed on Ubuntu and Linux Mint to avoid the "unable to determine host ID" error message [http://rhlug.pileus.org/wiki/Maple Link].
 * [http://www.maplesoft.com/support/help/Maple/view.aspx?path=efficiency Efficient Maple programming]
 * [http://www.mapleprimes.com/posts/41935-Maple-401 Maple 401]
 
