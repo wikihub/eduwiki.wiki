@@ -1,4 +1,5 @@
 = HTML5 =
+* [http://collapsehtml5.wordpress.com/2013/09/23/html5-is-the-future-of-book-authorship/ HTML5 is the future of book authorship]
 * [https://speakerdeck.com/zcbenz/node-webkit-app-runtime-based-on-chromium-and-node-dot-js Node-Webkit]
 * [https://github.com/subtleGradient/Appify-UI Appify UI]
 
