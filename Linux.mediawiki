@@ -2,3 +2,4 @@
 * [http://funkaoshi.com/blog/could-not-open-a-connection-to-your-authentication-agent ssh-add could not open connection to authentication agent]
 * [http://www.cygwin.com/ Cygwin: A Linux like environment for Windows]
 * [http://x.cygwin.com/docs/ug/using-remote-apps.html Displaying remote clients using Cygwin/X]
+* [http://jrmiii.com/attachments/Vim.pdf Vim Cheatsheet]
