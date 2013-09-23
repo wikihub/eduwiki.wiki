@@ -1,0 +1,1 @@
+* [http://collapsehtml5.wordpress.com/2013/09/23/html5-is-the-future-of-book-authorship/ HTML5 is the future of book authorship]
