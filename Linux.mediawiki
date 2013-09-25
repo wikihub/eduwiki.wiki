@@ -3,3 +3,4 @@
 * [http://www.cygwin.com/ Cygwin: A Linux like environment for Windows]
 * [http://x.cygwin.com/docs/ug/using-remote-apps.html Displaying remote clients using Cygwin/X]
 * [http://jrmiii.com/attachments/Vim.pdf Vim Cheatsheet]
+* To add a custom application to "Open with", install thunar
