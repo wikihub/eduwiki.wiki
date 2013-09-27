@@ -4,3 +4,4 @@
 * [http://x.cygwin.com/docs/ug/using-remote-apps.html Displaying remote clients using Cygwin/X]
 * [http://jrmiii.com/attachments/Vim.pdf Vim Cheatsheet]
 * To add a custom application to "Open with", install thunar
+* [http://xmodulo.com/2013/04/how-to-mount-remote-directory-over-ssh-on-linux.html How to mount a remote directory over ssh on Linux]
