@@ -1,6 +1,12 @@
 * [http://www.emacswiki.org/ Emacs wiki]
-* [http://www.emacswiki.org/cgi-bin/wiki/OrgMode Emacs Org Mode]
 * [http://bzg.fr/learn-emacs-lisp-in-15-minutes.html Learn Emacs lisp in 15 minutes]
 * [http://dr.barik.net/kb/Emacs Barik's guide to Emacs]
 * [http://clojure.jr0cket.co.uk/perfect-environment/emacs-leiningen-swank Installing emacs-goodies-el including the Maple mode on Emacs 24]
+
+= AUCTeX =
+* [http://kieranhealy.org/esk/starter-kit-latex.html Starter kit]
+
+= Org Mode =
+* [http://www.emacswiki.org/cgi-bin/wiki/OrgMode Emacs Org Mode]
 * [http://nakkaya.com/2010/09/07/writing-papers-using-org-mode/ Writing papers using org mode]
+* [http://www-public.it-sudparis.eu/~berger_o/weblog/2012/03/23/how-to-manage-and-export-bibliographic-notesrefs-in-org-mode/ How to manage and export bibliographic notesrefs in org mode]
