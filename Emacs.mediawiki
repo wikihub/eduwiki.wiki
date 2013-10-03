@@ -10,3 +10,4 @@
 * [http://www.emacswiki.org/cgi-bin/wiki/OrgMode Emacs Org Mode]
 * [http://nakkaya.com/2010/09/07/writing-papers-using-org-mode/ Writing papers using org mode]
 * [http://www-public.it-sudparis.eu/~berger_o/weblog/2012/03/23/how-to-manage-and-export-bibliographic-notesrefs-in-org-mode/ How to manage and export bibliographic notesrefs in org mode]
+* [http://blog.karssen.org/2013/08/22/using-bibtex-from-org-mode/ Using bibtex from org mode]
