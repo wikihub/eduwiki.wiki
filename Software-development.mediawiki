@@ -11,6 +11,7 @@
 * [http://daly.axiom-developer.org/ Timothy Daly]
 * [http://www.engr.mun.ca/~dpeters/7893/Notes/presentations/LiterateProgramming.pdf Literate Programming]
 * [http://www.emacswiki.org/cgi-bin/wiki/OrgMode Emacs Org Mode]
+* [http://www.jstatsoft.org/v46/i03 A Multi-Language Computing Environment for Literate Programming and Reproducible Research]
 
 = Version Control =
 * [http://git-scm.com/book Pro Git]
