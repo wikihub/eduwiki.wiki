@@ -4,4 +4,4 @@
 * The stand alone version of Maple requires that the lsb-core and lsb-base packages to be installed on Ubuntu and Linux Mint to avoid the "unable to determine host ID" error message [http://rhlug.pileus.org/wiki/Maple Link].
 * [http://www.maplesoft.com/support/help/Maple/view.aspx?path=efficiency Efficient Maple programming]
 * [http://www.mapleprimes.com/posts/41935-Maple-401 Maple 401]
-
+* [http://schwieters.org/cds/ Maple model for emacs]
