@@ -5,3 +5,4 @@
 * [http://www.maplesoft.com/support/help/Maple/view.aspx?path=efficiency Efficient Maple programming]
 * [http://www.mapleprimes.com/posts/41935-Maple-401 Maple 401]
 * [http://schwieters.org/cds/ Maple model for emacs]
+* To define a function using ArrayInterpolation: func := proc (a, b) -> ArrayInterpolation([x, y], Z, Array(1 .. 1, 1 .. 1, 1 .. 2, [[[a, b]]]), 'method' = 'spline')[1, 1] end proc
