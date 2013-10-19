@@ -30,6 +30,7 @@
 = WordPress =
 * [http://wordpress.com/ WordPress.com]
 * [http://wordpress.org/ WordPress.org]
+* [http://www.mediawiki.org/wiki/Extension:WPMW Wordpress and Wiki]
 == WordPress Apps ==
 * [https://www.uppsite.com/ UppSite]
 * [http://appifywp.com/ AppifyWP]
