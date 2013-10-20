@@ -31,6 +31,10 @@
 * [http://wordpress.com/ WordPress.com]
 * [http://wordpress.org/ WordPress.org]
 * [http://www.mediawiki.org/wiki/Extension:WPMW Wordpress and Wiki]
+
+== Wordpress Plugins ==
+* [http://susanne-jaeckel.de/download-and-changelog/ Awesome Flickr Gallery]
+
 == WordPress Apps ==
 * [https://www.uppsite.com/ UppSite]
 * [http://appifywp.com/ AppifyWP]
