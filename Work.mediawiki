@@ -62,7 +62,7 @@
 == Vancouver ==
 * [http://www.goddardconsulting.ca/index.html MATLAB and Simulink Consulting Services]
 
-== Waterloo ==
+== Waterloo Region ==
 * [http://www.opentext.com OpenText]
 * [http://www.teledynedalsa.com/ Teledyne DALSA]
 * [http://www.sandvine.com/ Sandvine]
@@ -73,6 +73,10 @@
 * [http://www.atsautomation.com/profile/careers/careers.asp Factory Automation Systems Integrator ATS - Careers]
 * [http://www.techtriangle.com/index.php Waterloo Region Economic Development - Canada's Technology Triangle - Waterloo Region Ontario, Canada]
 * [http://treehauscw.com/ Treehaus Collaborative Workspace]
+* [http://wiki.watpy.ca/Main_Page WatPy]
+* [http://www.hackademy.ca/ Hackademy]
+* [http://threefortynine.com/ 349]
+* [http://www.kwartzlab.ca/ Kwartzlab]
 
 = UK =
 * [http://www.eng.ox.ac.uk/about-us/jobs Job Vacancies — Department of Engineering Science] 
