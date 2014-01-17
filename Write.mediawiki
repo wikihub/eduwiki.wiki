@@ -27,8 +27,9 @@
 
 = Tools = 
 * Word Processing
-** [[HTML5]]
+** [[Emacs]]
 ** [[LaTeX]]
+** [[HTML5]]
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://johnmacfarlane.net/pandoc/ Pandoc]
