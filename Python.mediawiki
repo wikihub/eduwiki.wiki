@@ -35,3 +35,6 @@
 * [http://openbookproject.net/thinkcs/python/english3e/ How to Think Like a Computer Scientist]
 * [http://www.pythontutor.com/ Python Tutor]
 * [http://overapi.com/ overAPI]
+
+= Books =
+* [http://www.kevinsheppard.com/images/0/09/Python_introduction.pdf Introduction to Python for Econometrics, Statistics and Data Analysis]
