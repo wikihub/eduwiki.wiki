@@ -38,3 +38,10 @@
 
 = Books =
 * [http://www.kevinsheppard.com/images/0/09/Python_introduction.pdf Introduction to Python for Econometrics, Statistics and Data Analysis]
+
+= Cloud =
+* [http://www.openshift.com/ OPENSHIFT]
+* [http://nbviewer.ipython.org/github/Unidata/tds-python-workshop/blob/master/ipython-notebook-server.ipynb Remote iPython Notebooks]
+* [https://notebookcloud.appspot.com Notebook Cloud]
+* [http://www.windowsazure.com/en-us/documentation/articles/virtual-machines-python-ipython-notebook/ IPython on Windows Azure]
+* [http://www.picloud.com/ picloud]
