@@ -27,6 +27,7 @@
 
 = Tools = 
 * Word Processing
+** [[Markdown]]
 ** [[Emacs]]
 ** [[LaTeX]]
 ** [[HTML5]]
