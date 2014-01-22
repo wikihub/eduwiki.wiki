@@ -6,6 +6,7 @@
 * [jaxedit](http://jaxedit.com/mark/)
 * [Stackedit](https://stackedit.io/)
 * [Markable](http://markable.in/)
+* [MarkdownPad](http://markdownpad.com/)
 
 ## Resources
 * [What is Markdown](http://whatismarkdown.com/)
