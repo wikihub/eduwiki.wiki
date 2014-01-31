@@ -66,6 +66,7 @@
 * [http://bulletphysics.org/wordpress/ Game Physics Simulation] 
 * [http://bulletphysics.com/Bullet/BulletFull/ Bullet Collision Detection & Physics Library: Bullet Documentation] 
 * [http://schteppe.github.com/ammo.js-demos/ schteppe/ammo.js-demos @ GitHub] 
+* [http://lo-th.github.io/Oimo.js/index.html Oimo demos]
 * [http://www.bulletphysics.com/ftp/pub/test/physics/Bullet_User_Manual.pdf Bullet_User_Manual.pdf] 
 
 === Collision ===
