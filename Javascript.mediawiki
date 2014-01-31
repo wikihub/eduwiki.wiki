@@ -4,3 +4,4 @@
 * [http://www.numericjs.com/ Numeric JS]
 * [http://sylvester.jcoglan.com/ Sylvester]
 * [http://code.google.com/p/closure-library/ Closure]
+* [https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS List of languages that compile to JS]
