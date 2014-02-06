@@ -40,6 +40,7 @@
 * [http://weblog.benjaminsommer.com/blog/2012/05/13/comparison-of-webgl-framework-apis/ Comparison of WebGL Framework APIs | Benjamin Sommer Weblog] 
 * [http://www.webgl.com/ WebGL: All about OpenGL ES 2.0 for the Web] 
 * [http://granular.cs.umu.se/browserphysics/ Browser Physics]
+* [http://tonyparisi.wordpress.com/ Tony Parisi]
 
 === Three.js ===
 * [http://jeromeetienne.github.com/tquery/docs/ Class Index | tQuery library] 
