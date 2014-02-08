@@ -10,6 +10,8 @@
 * [http://html5hacks.com/blog/2013/06/17/add-narration-to-your-slide-deck-with-html5-audio/ Add Narration to Your Slide Deck With HTML5 Audio]
 * [https://github.com/gnab/remark Remark]
 * [http://theholyjava.wordpress.com/2013/03/24/markdown-javascript-great-html-presentation-decks/ Markdown Slide]
+* [https://github.com/egonSchiele/mdpress MdPress]
+* [http://johnmacfarlane.net/pandoc/ Pandoc]
 
 = iOS Apps =
 * [http://www.apple.com/apps/iwork/keynote/ Keynote]
