@@ -13,6 +13,7 @@
 * [https://github.com/egonSchiele/mdpress MdPress]
 * [http://johnmacfarlane.net/pandoc/ Pandoc]
 * [http://blog.jr0cket.co.uk/2014/01/github-pages-for-revealjs-slides-via-emacs-org-mode.html github pages for revealjs slides via emacs org-mode]
+* [http://www.impressivewebs.com/html-slidedeck-toolkits/ HTML slidedeck toolkits]
 
 = iOS Apps =
 * [http://www.apple.com/apps/iwork/keynote/ Keynote]
