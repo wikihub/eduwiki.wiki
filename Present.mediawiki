@@ -14,6 +14,7 @@
 * [http://johnmacfarlane.net/pandoc/ Pandoc]
 * [http://blog.jr0cket.co.uk/2014/01/github-pages-for-revealjs-slides-via-emacs-org-mode.html github pages for revealjs slides via emacs org-mode]
 * [http://www.impressivewebs.com/html-slidedeck-toolkits/ HTML slidedeck toolkits]
+* [http://caseywatts.github.io/2012/12/12/markdown_to_slide_presentation/ Markdown to slide presentation]
 
 = iOS Apps =
 * [http://www.apple.com/apps/iwork/keynote/ Keynote]
