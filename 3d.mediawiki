@@ -46,6 +46,7 @@
 * [http://jeromeetienne.github.com/tquery/docs/ Class Index | tQuery library] 
 * [http://learningthreejs.com/blog/2012/06/05/3d-physics-with-three-js-and-physijs/ Learning Three.js: 3D Physics With Three.js and Physijs] 
 * [http://learningthreejs.com/ Learning Three.js]
+* [http://dimroc.github.io/reveal.js-threejs/#/ WebGL with Three.JS]
 
 == Printer ==
 * [http://www.shapeways.com/ Customize and create 3D printed products. Welcome to the Future of Stuff.] 
