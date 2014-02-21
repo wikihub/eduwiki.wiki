@@ -3,7 +3,11 @@
 * [http://www.cemc.uwaterloo.ca/ CEMC]
 
 = Languages =
-* [http://www.milaolanguage.com/ Milao - Spanish]
+* [[English]]
+* [[French]]
+* [[Spanish]]
+
+
 
 = Online Courses =
 * [http://www.eeci-institute.eu/index.php?p=GSC EECI]
