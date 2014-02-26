@@ -26,6 +26,7 @@
 ** [http://www.tornadoweb.org/ Tornado Web Server]
 ** [http://www.zeromq.org/ 0MQ]
 ** [https://github.com/pleabargain/ipynb_notebooks ipynb Notebooks]
+** [http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/Custom%20Display%20Logic.ipynb  IPython output format]
 
 = Learning =
 * [http://www.codecademy.com/tracks/python Codecademy]
