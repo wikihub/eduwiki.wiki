@@ -14,7 +14,7 @@
 * [atavist, markdown site generator](https://npmjs.org/package/atavist)
 
 ## Tools
-* [Try Pnadoc](http://johnmacfarlane.net/pandoc/try/)
+* [Try Pandoc](http://johnmacfarlane.net/pandoc/try/)
 * [Python-Markdown](http://pythonhosted.org//Markdown/index.html)
 * [78 Tools for writing and previewing Markdown](http://mashable.com/2013/06/24/markdown-tools/)
 
