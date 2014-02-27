@@ -1,3 +1,7 @@
 * [HTML5 is the future of book authorship](http://collapsehtml5.wordpress.com/2013/09/23/html5-is-the-future-of-book-authorship/)
 * [Bootswatch](http://bootswatch.com/)
 * [Build with bootstrap](http://builtwithbootstrap.com/)
+* [Initializr](http://www.initializr.com/)
+* [Foundation](http://foundation.zurb.com/)
+* [Bootstrap](http://getbootstrap.com/2.3.2/)
+* [jQuery Boilerplate](http://jqueryboilerplate.com/)
