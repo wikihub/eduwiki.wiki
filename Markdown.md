@@ -1,3 +1,6 @@
+## Writing papers
+* [Plain Text Papers Pandoc](http://kieranhealy.org/blog/archives/2014/01/23/plain-text/)
+
 ## Editors
 * [Haroo Pad](http://pad.haroopress.com/)
 * [Dillinger](http://dillinger.io/)
