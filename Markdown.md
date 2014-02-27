@@ -2,6 +2,7 @@
 * [Plain Text Papers Pandoc](http://kieranhealy.org/blog/archives/2014/01/23/plain-text/)
 
 ## Editors
+* [StackEdit](https://stackedit.io)
 * [Haroo Pad](http://pad.haroopress.com/)
 * [Dillinger](http://dillinger.io/)
 * [Draftin](http://draftin.com)
