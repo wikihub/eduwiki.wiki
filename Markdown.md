@@ -17,6 +17,9 @@
 ## Themes
 * [Markdown CSS themes](https://github.com/jasonm23/markdown-css-themes)
 
+## Templates
+* [Pandoc templates](https://github.com/jgm/pandoc-templates)
+
 ## Tools
 * [Try Pandoc](http://johnmacfarlane.net/pandoc/try/)
 * [Python-Markdown](http://pythonhosted.org//Markdown/index.html)
