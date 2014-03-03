@@ -19,6 +19,7 @@
 
 ## Templates
 * [Pandoc templates](https://github.com/jgm/pandoc-templates)
+* [Resume](http://cmwelsh.com/beautiful-resumes-with-markdown-and-latex)
 
 ## Tools
 * [Try Pandoc](http://johnmacfarlane.net/pandoc/try/)
