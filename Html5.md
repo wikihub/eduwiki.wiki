@@ -10,3 +10,6 @@
 
 # CSS
 * [CSS Zen Garden](http://csszengarden.com/)
+
+# Math
+* [Mathjax lazyload](https://github.com/Dashed/mathjax-lazyload)
