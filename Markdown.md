@@ -2,6 +2,7 @@
 * [Plain Text Papers Pandoc](http://kieranhealy.org/blog/archives/2014/01/23/plain-text/)
 
 ## Editors
+* [Hallo](http://hallojs.org/)
 * [Strapdownjs](http://strapdownjs.com/) - [Mathjax support with conflict](https://gist.github.com/memeplex/6309540)
 * [Texts](http://www.texts.io/)
 * [StackEdit](https://stackedit.io)
