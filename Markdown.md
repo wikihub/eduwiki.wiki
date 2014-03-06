@@ -15,6 +15,9 @@
 * [MarkdownPad](http://markdownpad.com/)
 * [atavist, markdown site generator](https://npmjs.org/package/atavist)
 
+## Blog
+* [Installing Jekyll on Windows](http://thedustytome.blogspot.ca/2014/02/getting-jekyll-up-and-running-on-windows.html)
+
 ## Themes
 * [Markdown CSS themes](https://github.com/jasonm23/markdown-css-themes)
 
