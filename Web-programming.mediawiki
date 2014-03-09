@@ -35,6 +35,8 @@
 
 = Web Programming =
 * [https://www.djangoproject.com/ django]
+* [http://homepages.see.leeds.ac.uk/~eeaol/about/ Poole]
+* [http://staticsitegenerators.net/ Static site generators]
 
 = WordPress =
 * [http://wordpress.com/ WordPress.com]
