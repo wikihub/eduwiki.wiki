@@ -18,6 +18,7 @@
 
 == Pictures ==
 * [http://paulrobertlloyd.com/2009/06/social_media_icons/ Social media icons]
+* [https://www.flickr.com/photos/jurgenappelo/sets/72157630992145320 Noop]
 
 = PHP =
 * [http://www.yiiframework.com/ Yii]
