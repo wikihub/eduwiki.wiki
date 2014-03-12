@@ -1,3 +1,6 @@
+= Learning Methods =
+* [http://www.mat.univie.ac.at/~neum/learn.html Learn to Learn]
+
 = Math Education =
 * [http://www.artofproblemsolving.com/Resources/index.php Art of Problem Solving]
 * [http://www.cemc.uwaterloo.ca/ CEMC]
