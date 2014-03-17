@@ -20,3 +20,4 @@
 * [[Tips]]
 * [[Web Programming]]
 * [http://www.philocomp.net/home.htm PhiloComp]
+* [https://tldrlegal.com/ Software Licenses in Plain English]
