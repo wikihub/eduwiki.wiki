@@ -27,3 +27,8 @@
 * [[Emacs]]
 * [http://www.eclipse.org/ Eclipse]
 * [http://notepad-plus-plus.org Notepad++]
+
+= Cloud Computing =
+* [https://koding.com/ Koding]
+* [https://www.wakari.io/ Wakari]
+* [http://cloudfoundry.org/ Cloud Foundry]
