@@ -29,6 +29,7 @@
 ** [http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/Custom%20Display%20Logic.ipynb  IPython output format]
 
 = Learning =
+* [http://docs.python-guide.org/en/latest/ The Hitchhiker’s Guide to Python!]
 * [http://www.codecademy.com/tracks/python Codecademy]
 * [http://jwork.org/learn/doc/doku.php?id=python:start jLearn]
 * [http://www.vogella.com/articles/Python/article.html#python Vogella]
