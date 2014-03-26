@@ -4,6 +4,7 @@
 
 = People =
 * [http://pydanny.com/ PyDanny]
+* [http://dml.riken.jp/~rob/ J Robert Johansson, Ph.D.]
 
 = Packages =
 * [http://code.google.com/p/mpmath/ mpMath]
