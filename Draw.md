@@ -7,3 +7,4 @@
 * [Lucid Charts](https://www.lucidchart.com/)
 * [UniConvertor](http://sk1project.org/modules.php?name=Products&product=uniconvertor&op=download)
 * [Google Drawing](https://support.google.com/drive/answer/177123?hl=en)
+* [Online image converter](http://www.sciweavers.org/free-online-image-converter)
