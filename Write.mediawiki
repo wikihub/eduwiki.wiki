@@ -35,13 +35,6 @@
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://johnmacfarlane.net/pandoc/ Pandoc]
 ** [http://jemdoc.jaboc.net/ jemdoc]
-* Image Editors
-** [http://www.gimp.org/ GIMP]
-** [http://inkscape.org/ Inkscape]
-** To convert an EPS to PDF and crop the white space around the figure, you need to have [http://miktex.org/ MikTeX] installed and then use this command: ps2pdf -dEPSCrop filename.eps filename.pdf
-* Graphs and Charts
-** [http://www.yworks.com/en/products_yed_about.html yEd]
-** [https://www.lucidchart.com/ Lucid Charts]
 * Grammar
 ** [http://www.stylewriter-usa.com/stylewriter-free-download.php StyleWriter: Plain English Manuscript Editing Software for MS-WORD] 
 ** [http://www.whitesmoke.com/ WhiteSmoke - English Grammar Checker Software] 
