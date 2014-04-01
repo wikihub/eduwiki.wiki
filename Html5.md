@@ -8,6 +8,9 @@
 * [HTML5 Boilerplate](http://html5boilerplate.com/)
 * [CSS frameworks](http://mashable.com/2013/04/26/css-boilerplates-frameworks/)
 
+# Editors
+* [Brackets](http://brackets.io/)
+
 # CSS
 * [CSS Zen Garden](http://csszengarden.com/)
 * [CSS text animation](http://jschr.github.io/textillate/)
