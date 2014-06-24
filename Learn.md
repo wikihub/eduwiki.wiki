@@ -262,8 +262,6 @@
 
 # Other Interesting Blogs
 
--   [thestuffofmen.com](http://thestuffofmen.com/) - cool stuff
-    every man should own
 -   [artofmanliness.com](http://artofmanliness.com/)- learn man
     stuff
 -   [johnnywebber.com](http://johnnywebber.com/) - hobbies, habits,
