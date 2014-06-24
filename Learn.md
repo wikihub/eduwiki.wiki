@@ -1,32 +1,3 @@
-# Online Courses
-
--   [EECI](http://www.eeci-institute.eu/index.php?p=GSC)
--   [Udemy - Academy of You](http://www.udemy.com/)
--   [The Open Academy](http://theopenacademy.com/)
--   [VideoLectures](http://videolectures.net/)
--   [Connexions](http://cnx.org/)
--   [Udacity](http://www.udacity.com/)
--   [eduMedia](http://www.edumedia-sciences.com/en/)
--   [ExploreLearning](http://www.explorelearning.com/)
--   [Skillshare](http://www.skillshare.com/)
--   [Khan Academy](http://www.khanacademy.org/)
--   [Coursera](https://www.coursera.org/)
--   [Novoed](https://novoed.com/)
--   [Mathematical Monk -
-    YouTube](http://www.youtube.com/user/mathematicalmonk)
--   [USTREAM](http://www.ustream.tv/education-learningannex)
--   [OpenStax College](http://openstaxcollege.org/)
--   [EDU - YouTube](http://www.youtube.com/education)
--   [Pathwright](http://www.pathwright.com/#/index)
--   [StraighterLine](http://www.straighterline.com/)
--   [Course Hero](http://www.coursehero.com/)
--   [TeachersPayTeachers](http://www.teacherspayteachers.com/)
--   [PeepCode](https://peepcode.com/)
--   [Floating University](http://www.floatinguniversity.com/)
--   [High School Physics
-    Lesson](https://www.teachingchannel.org/videos/physics-graphing-lesson)
--   [ActiveMath Web](http://www.activemath.org/Software)
-
 # Educational/Learning
 
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
@@ -58,6 +29,35 @@
     these skills are applicable to women as well.
 -   [Work.com](http://www.work.com/) - An extensive directory of
     how-to guides for beginning entrepreneurs.
+
+# Online Courses
+
+-   [EECI](http://www.eeci-institute.eu/index.php?p=GSC)
+-   [Udemy - Academy of You](http://www.udemy.com/)
+-   [The Open Academy](http://theopenacademy.com/)
+-   [VideoLectures](http://videolectures.net/)
+-   [Connexions](http://cnx.org/)
+-   [Udacity](http://www.udacity.com/)
+-   [eduMedia](http://www.edumedia-sciences.com/en/)
+-   [ExploreLearning](http://www.explorelearning.com/)
+-   [Skillshare](http://www.skillshare.com/)
+-   [Khan Academy](http://www.khanacademy.org/)
+-   [Coursera](https://www.coursera.org/)
+-   [Novoed](https://novoed.com/)
+-   [Mathematical Monk -
+    YouTube](http://www.youtube.com/user/mathematicalmonk)
+-   [USTREAM](http://www.ustream.tv/education-learningannex)
+-   [OpenStax College](http://openstaxcollege.org/)
+-   [EDU - YouTube](http://www.youtube.com/education)
+-   [Pathwright](http://www.pathwright.com/#/index)
+-   [StraighterLine](http://www.straighterline.com/)
+-   [Course Hero](http://www.coursehero.com/)
+-   [TeachersPayTeachers](http://www.teacherspayteachers.com/)
+-   [PeepCode](https://peepcode.com/)
+-   [Floating University](http://www.floatinguniversity.com/)
+-   [High School Physics
+    Lesson](https://www.teachingchannel.org/videos/physics-graphing-lesson)
+-   [ActiveMath Web](http://www.activemath.org/Software)
 
 # Skills
 -   [Learn to Learn](http://www.mat.univie.ac.at/~neum/learn.html)
