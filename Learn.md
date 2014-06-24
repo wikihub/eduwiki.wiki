@@ -1,18 +1,3 @@
-# Learning Methods
--   [Learn to Learn](http://www.mat.univie.ac.at/~neum/learn.html)
-
-# Math Education
-
--   [Art of Problem
-    Solving](http://www.artofproblemsolving.com/Resources/index.php)
--   [CEMC](http://www.cemc.uwaterloo.ca/)
-
-# Languages
-
--   [English](English "wikilink")
--   [French](French "wikilink")
--   [Spanish](Spanish "wikilink")
-
 # Online Courses
 
 -   [EECI](http://www.eeci-institute.eu/index.php?p=GSC)
@@ -42,8 +27,7 @@
     Lesson](https://www.teachingchannel.org/videos/physics-graphing-lesson)
 -   [ActiveMath Web](http://www.activemath.org/Software)
 
-# Cool websites
-## Educational/Learning
+# Educational/Learning
 
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
     on just about any subject
@@ -75,8 +59,8 @@
 -   [Work.com](http://www.work.com/) - An extensive directory of
     how-to guides for beginning entrepreneurs.
 
-## Learn Skills
-
+# Skills
+-   [Learn to Learn](http://www.mat.univie.ac.at/~neum/learn.html)
 -   [highercomputingforeveryone.com](http://www.highercomputingforeveryone.com/Course_1/Unit_1/Lesson_1/)-
     learn to program in C
 -   [thechesswebsite.com](http://thechesswebsite.com/)- a bunch
@@ -109,7 +93,19 @@
     expert answers the most sought-after questions regarding creative
     projects for DIY enthusiasts.
 
-## Useful Web Apps
+# Math Education
+
+-   [Art of Problem
+    Solving](http://www.artofproblemsolving.com/Resources/index.php)
+-   [CEMC](http://www.cemc.uwaterloo.ca/)
+
+# Languages
+
+-   [English](English "wikilink")
+-   [French](French "wikilink")
+-   [Spanish](Spanish "wikilink")
+
+# Useful Web Apps
 
 -   [mint.com](http://mint.com/)- for budgeting your money
 -   [duckduckgo.com](http://duckduckgo.com/)- a search engine
@@ -231,7 +227,7 @@
     video-tutorials and screencasts site for free and open-source
     software.  The large majority are free to watch and download.
 
-## Entertainment- Music, Movies, Sports, Books
+# Entertainment- Music, Movies, Sports, Books
 
 -   [redditunes.com](http://redditunes.com/) - Reddit's favorite
     music
@@ -264,7 +260,7 @@
     write like
 -   [iwl.com](http://iwl.com/) - 
 
-## Other Interesting Blogs
+# Other Interesting Blogs
 
 -   [thestuffofmen.com](http://thestuffofmen.com/) - cool stuff
     every man should own
