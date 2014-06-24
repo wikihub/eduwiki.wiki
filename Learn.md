@@ -128,7 +128,6 @@
 -   [newsmap.jp](http://newsmap.jp/)- popular news headlines
 -   [radioreference.com](http://radioreference.com/)- listen to radio channels across the nation
 -   [jimmyr.com](http://jimmyr.com/)- link aggregator
--   [msworddit.com](http://msworddit.com/) - Reddit in Microsoft Word form
 -   [wepay.com](http://wepay.com/)- like paypal but less scummy
 -   [heavens-above.com](http://heavens-above.com/)- follow satellites and constellations
 -   [whatismyip.com](http://whatismyip.com/)- figure out you I.P. address
