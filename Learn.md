@@ -191,8 +191,6 @@
 -   [sbnation.com](http://sbnation.com/)- awesome community of sports blogs
 -   [justthefirstframe.com](http://justthefirstframe.com/)- just the first frame of today's webcomics
 -   [music-map.com](http://music-map.com/) - find similar musicians
--   [iwl.m](http://iwl.com/)e - find which famous writer your write like
--   [iwl.com](http://iwl.com/)
 
 # Other Interesting Blogs
 
