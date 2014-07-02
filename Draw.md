@@ -8,3 +8,4 @@
 * [UniConvertor](http://sk1project.org/modules.php?name=Products&product=uniconvertor&op=download)
 * [Google Drawing](https://support.google.com/drive/answer/177123?hl=en)
 * [Online image converter](http://www.sciweavers.org/free-online-image-converter)
+* [XKCD style graphs](http://nbviewer.ipython.org/url/jakevdp.github.com/downloads/notebooks/XKCD_plots.ipynb)
