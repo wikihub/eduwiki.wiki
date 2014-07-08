@@ -10,3 +10,6 @@
 = PhD Tips =
 * [http://blog.prof.so/2012/12/stop.html When to stop a PhD]
 * [http://www.insidehighered.com/blogs/university-venus/phd-dropout PhD dropout]
+
+= Tools =
+* [http://dirtdirectory.org/category Dirt Directory]
