@@ -35,6 +35,8 @@
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://johnmacfarlane.net/pandoc/ Pandoc]
 ** [http://jemdoc.jaboc.net/ jemdoc]
+* Mind Maps
+** [http://www.mind-mapping.org/ Mind Mapping]
 * Grammar
 ** [http://www.stylewriter-usa.com/stylewriter-free-download.php StyleWriter: Plain English Manuscript Editing Software for MS-WORD] 
 ** [http://www.whitesmoke.com/ WhiteSmoke - English Grammar Checker Software] 
