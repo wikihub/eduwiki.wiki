@@ -9,3 +9,7 @@
 
 ## Remote Control Cars
 * [MobotBTCar](http://www.mobot.es/MobotBTCar.html)
+
+## Research Centers
+* [Field Robotics Center](http://www.frc.ri.cmu.edu/)
+* [Robotics Institute](http://www.ri.cmu.edu/)
