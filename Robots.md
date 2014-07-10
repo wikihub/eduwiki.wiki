@@ -4,6 +4,7 @@
 * [Android Arduino Connection Options](http://www.slideshare.net/Sudar/building-robotsusingandroidandarduino)
 * [Arduino Balancing Robot](http://www.instructables.com/id/2-Wheel-Self-Balancing-Robot-by-using-Arduino-and-/)
 * [Finch Robot](http://www.finchrobot.com/)
+* [Hummingbird Kit](http://www.hummingbirdkit.com/)
 
 ## Self Balancing Robots
 * [Balanduino](http://www.balanduino.net)
