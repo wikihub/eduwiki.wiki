@@ -3,6 +3,7 @@
 ## Arduino
 
 * [LightBlue Bean](http://punchthrough.com/bean/)
+* [Pinocc](https://pinocc.io/)
 * [Uno](http://arduino.cc/en/Main/ArduinoBoardUno)
     * [Parts List](https://wiki.london.hackspace.org.uk/view/Project:UACs)
 * [Mega](http://arduino.cc/en/Main/ArduinoBoardMega2560)
