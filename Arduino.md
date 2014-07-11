@@ -144,6 +144,7 @@
 * [Nodebots](http://nodebots.io/)
 * [Firmata](http://www.firmata.org)
 * [JS Robotics](http://www.instructables.com/id/Javascript-robotics-and-browser-based-Arduino-cont/)
+* [Cylon.js](http://cylonjs.com/)
 
 # Kits
 
