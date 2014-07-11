@@ -2,6 +2,7 @@
 
 ## Arduino
 
+* [LightBlue Bean](http://punchthrough.com/bean/)
 * [Uno](http://arduino.cc/en/Main/ArduinoBoardUno)
     * [Parts List](https://wiki.london.hackspace.org.uk/view/Project:UACs)
 * [Mega](http://arduino.cc/en/Main/ArduinoBoardMega2560)
@@ -97,6 +98,9 @@
 12. [Freeduino](http://www.freeduino.org/)
 13. [Oscilloscope](http://www.seeedstudio.com/wiki/index.php?title=DSO_Nano_v2)
 14. [Funnel](http://funnel.cc/)
+15. [Duino 4 Projects](http://duino4projects.com/)
+16. [Hackster](https://www.hackster.io)
+
 
 ### Low Power GSM Data Logger
 
