@@ -149,6 +149,7 @@
 * [Artoo](http://artoo.io/)
 * [Arduino + Processing](http://williamjturkel.net/teaching/history-9832b-interactive-exhibit-design-winter-2012-connecting-arduino-to-processing-with-firmata/)
 * [Arduino + Android](https://code.google.com/p/android-firmata/)
+* [Spark](https://www.spark.io/)
 
 # Kits
 
