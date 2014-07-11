@@ -11,4 +11,7 @@
 
 # Projects
 * [Pi 3D Scanner](http://www.pi3dscan.com/)
+
+## Robots
 * [BrickPi](http://www.dexterindustries.com/BrickPi/)
+* [GoPiGo](http://www.dexterindustries.com/GoPiGo.html)
