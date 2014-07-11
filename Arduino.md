@@ -141,6 +141,7 @@
 * [Pinoccio](https://pinocc.io/)
 * [Adromatic](http://ardomotic.com/)
 * [Bitlash Commander](https://www.npmjs.org/package/bitlash-commander)
+* [Nodebots](http://nodebots.io/)
 
 # Kits
 
