@@ -11,3 +11,4 @@
 
 # Projects
 * [Pi 3D Scanner](http://www.pi3dscan.com/)
+* [BrickPi](http://www.dexterindustries.com/BrickPi/)
