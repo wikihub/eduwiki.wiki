@@ -3,6 +3,8 @@
 * [Raspberry Pi HTPC](http://htpcbuild.com/hardware/standalone-htpc-build/raspberry-pi-htpc/)
 * [XBMC](http://wiki.xbmc.org/index.php?title=Raspberry_Pi)
 * [XBian](http://xbian.org/)
+* [RaspberryPi io](http://raspberry.io/projects/view/arduino-pi/)
+* [Arduino Pi](http://raspberry.io/projects/view/arduino-pi/)
 
 # Learning
 * [Raspberry Pi Learning on Github](https://github.com/raspberrypilearning)
