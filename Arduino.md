@@ -139,6 +139,7 @@
 
 * [Noduino](http://semu.github.io/noduino/)
 * [Pinoccio](https://pinocc.io/)
+* [Adromatic](http://ardomotic.com/)
 
 # Kits
 
