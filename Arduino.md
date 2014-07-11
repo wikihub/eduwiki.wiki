@@ -142,6 +142,7 @@
 * [Adromatic](http://ardomotic.com/)
 * [Bitlash Commander](https://www.npmjs.org/package/bitlash-commander)
 * [Nodebots](http://nodebots.io/)
+* [Firmata](http://www.firmata.org)
 
 # Kits
 
