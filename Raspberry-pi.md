@@ -15,3 +15,4 @@
 ## Robots
 * [BrickPi](http://www.dexterindustries.com/BrickPi/)
 * [GoPiGo](http://www.dexterindustries.com/GoPiGo.html)
+* [RPi Car](https://www.youtube.com/watch?v=LlFkybEQFFA&list=PLQVvvaa0QuDeJlgD1RX9_49tMLUxvIxF4)
