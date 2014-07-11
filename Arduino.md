@@ -135,7 +135,7 @@
 7.  [Firefly](http://fireflyexperiments.com/)
 8.  [NewSoftSerial](http://arduiniana.org/libraries/newsoftserial/)
 
-## Internet of Things
+## Wireless
 
 * [Noduino](http://semu.github.io/noduino/)
 * [Pinoccio](https://pinocc.io/)
@@ -146,6 +146,7 @@
 * [JS Robotics](http://www.instructables.com/id/Javascript-robotics-and-browser-based-Arduino-cont/)
 * [Cylon.js](http://cylonjs.com/)
 * [Artoo](http://artoo.io/)
+* [Arduino + Processing](http://williamjturkel.net/teaching/history-9832b-interactive-exhibit-design-winter-2012-connecting-arduino-to-processing-with-firmata/)
 
 # Kits
 
