@@ -54,6 +54,7 @@
 * [IOIO](https://github.com/ytai/ioio/wiki)
 * [ADK](http://arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK)
 * [Amarino](http://www.amarino-toolkit.net/)
+* [Arduino Commander](http://arduinocommander.blogspot.ca/)
 
 # Shields
 
