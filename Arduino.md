@@ -102,7 +102,6 @@
 15. [Duino 4 Projects](http://duino4projects.com/)
 16. [Hackster](https://www.hackster.io)
 
-
 ### Low Power GSM Data Logger
 
 1.  [Low Power](http://playground.arduino.cc/Learning/Atmega83-3V)
@@ -135,6 +134,11 @@
 6.  [Simulink](http://www.mathworks.com/matlabcentral/fileexchange/30277-embedded-coder-target-for-arduino)
 7.  [Firefly](http://fireflyexperiments.com/)
 8.  [NewSoftSerial](http://arduiniana.org/libraries/newsoftserial/)
+
+## Internet of Things
+
+* [Noduino](http://semu.github.io/noduino/)
+* [Pinoccio](https://pinocc.io/)
 
 # Kits
 
