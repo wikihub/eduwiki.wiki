@@ -8,3 +8,6 @@
 
 # Learning
 * [Raspberry Pi Learning on Github](https://github.com/raspberrypilearning)
+
+# Projects
+* [Pi 3D Scanner](http://www.pi3dscan.com/)
