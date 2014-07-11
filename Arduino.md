@@ -140,6 +140,7 @@
 * [Noduino](http://semu.github.io/noduino/)
 * [Pinoccio](https://pinocc.io/)
 * [Adromatic](http://ardomotic.com/)
+* [Bitlash Commander](https://www.npmjs.org/package/bitlash-commander)
 
 # Kits
 
