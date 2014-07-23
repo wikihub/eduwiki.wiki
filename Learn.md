@@ -1,7 +1,7 @@
 # Educational/Learning
 
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
-    on just about any subject
+-   [OpenCurriculum](http://www.opencurriculum.org/)
 -   [ted.com](http://ted.com/)- lectures by smart people
 -   [academicearth.org](http://www.academicearth.org/) - classroom
     lectures
