@@ -1,13 +1,12 @@
 # Math Education
-*   [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
-*   [CEMC](http://www.cemc.uwaterloo.ca/)
-*   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
-*   [OpenCurriculum](http://www.opencurriculum.org/)
-*   [Wild About Math](http://wildaboutmath.com/)
-
-# Weblogs
+* [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
+* [CEMC](http://www.cemc.uwaterloo.ca/)
+* [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
+* [OpenCurriculum](http://www.opencurriculum.org/)
+* [Wild About Math](http://wildaboutmath.com/)
 * [Math Mama Writes](http://mathmamawrites.blogspot.ca/)
-*   [Let's play Math](http://letsplaymath.net/)
+* [Let's play Math](http://letsplaymath.net/)
+* [Living Math](http://www.livingmath.net/)
 
 # Mental Calculation
 * [Beat the Calculator](http://mathforum.org/k12/mathtips/beatcalc.html)
