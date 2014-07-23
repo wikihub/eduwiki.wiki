@@ -1,7 +1,7 @@
 # Math Education
 * [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
 * [CEMC](http://www.cemc.uwaterloo.ca/)
-* [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
+* [Wolfram alpha](http://wolframalpha.com/) - a computational knowledge engine
 * [OpenCurriculum](http://www.opencurriculum.org/)
 * [Wild About Math](http://wildaboutmath.com/)
 * [Math Mama Writes](http://mathmamawrites.blogspot.ca/)
