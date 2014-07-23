@@ -91,6 +91,7 @@
 
 ## Game based learning
 - [Resource Roundup](http://www.edutopia.org/game-based-learning-resource-roundup)
+- [Playing with Math](http://www.playingwithmath.org/)
 
 # Languages
 
