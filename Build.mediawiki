@@ -1,6 +1,7 @@
 * [[3D Printing]]
 * [[Arduino]]
 * [[Embedded Systems]]
+* [[Internet of Things]]
 * [[LEGO MINDSTORMS]]
 * [[Raspberry Pi]]
 * [[Robots]]
