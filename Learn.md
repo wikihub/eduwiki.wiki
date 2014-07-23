@@ -87,7 +87,7 @@
 -   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
 -   [OpenCurriculum](http://www.opencurriculum.org/)
 -   [Mental Calculation](Mental Calculation "wikilink")
--   [wild About Math](http://wildaboutmath.com/)
+-   [Wild About Math](http://wildaboutmath.com/)
 
 ## Game based learning
 - [Resource Roundup](http://www.edutopia.org/game-based-learning-resource-roundup)
