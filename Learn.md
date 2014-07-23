@@ -98,6 +98,7 @@
 -   [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
 -   [CEMC](http://www.cemc.uwaterloo.ca/)
 -   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
+-   [OpenCurriculum](http://www.opencurriculum.org/)
 
 ## Game based learning
 - [Resource Roundup](http://www.edutopia.org/game-based-learning-resource-roundup)
