@@ -1,0 +1,1 @@
+* [Beat the Calculator](http://mathforum.org/k12/mathtips/beatcalc.html)
