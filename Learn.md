@@ -1,3 +1,7 @@
+# Topics
+-   [Mathematics](Mathematics "wikilink")
+
+
 # Educational/Learning
 
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
@@ -80,14 +84,6 @@
     for rip-up, knock-out home improvement projects.  The site offers
     expert answers the most sought-after questions regarding creative
     projects for DIY enthusiasts.
-
-## Math Education
--   [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
--   [CEMC](http://www.cemc.uwaterloo.ca/)
--   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
--   [OpenCurriculum](http://www.opencurriculum.org/)
--   [Mental Calculation](Mental Calculation "wikilink")
--   [Wild About Math](http://wildaboutmath.com/)
 
 ## Game based learning
 - [Resource Roundup](http://www.edutopia.org/game-based-learning-resource-roundup)
