@@ -3,35 +3,23 @@
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
 -   [OpenCurriculum](http://www.opencurriculum.org/)
 -   [ted.com](http://ted.com/)- lectures by smart people
--   [academicearth.org](http://www.academicearth.org/) - classroom
-    lectures
--   [freerice.com](http://freerice.com/) - expand your vocabulary
-    while feeding the hungry
--   [lizardpoint.com](http://lizardpoint.com/)- a collection of
-    geography quizzes
+-   [academicearth.org](http://www.academicearth.org/) - classroom lectures
+-   [freerice.com](http://freerice.com/) - expand your vocabulary while feeding the hungry
+-   [lizardpoint.com](http://lizardpoint.com/)- a collection of geography quizzes
 -   [mathrun.net](http://mathrun.net/)- timed math quizzes
--   [classicshorts.com](http://classicshorts.com/) - the best short
-    stories
+-   [classicshorts.com](http://classicshorts.com/) - the best short stories
 -   [erowid.org](http://erowid.org/)- learn about drugs
--   [unplugthetv.com](http://unplugthetv.com/)- a collection of
-    intellectually stimulating videos
--   [factsie.com](http://factsie.com/) - a place to learn amazing
-    and unusual historical and scientific facts
--   [100+ Google Tricks That Will Save You
-    Time](http://www.eternalcode.com/100-google-tricks-that-will-save-you-time-in-school)
-    - Today, knowing how to use Google effectively is a vital skill. 
-    This list links out to enough Google related resources to make you
-    an elite Google hacker.
--   [100 Skills Every Man Should
-    Know](http://www.popularmechanics.com/home/skills/4284709) -
-    Another compilation article with instructions to help you learn new
+-   [unplugthetv.com](http://unplugthetv.com/)- a collection of intellectually stimulating videos
+-   [factsie.com](http://factsie.com/) - a place to learn amazing and unusual historical and scientific facts
+-   [100+ Google Tricks That Will Save You Time](http://www.eternalcode.com/100-google-tricks-that-will-save-you-time-in-school)
+    - Today, knowing how to use Google effectively is a vital skill. This list links out to enough Google related resources to make you an elite Google hacker.
+-   [100 Skills Every Man Should Know](http://www.popularmechanics.com/home/skills/4284709) 
+    - Another compilation article with instructions to help you learn new
     skills.  This one says it's geared for men, but I think most of
     these skills are applicable to women as well.
--   [Work.com](http://www.work.com/) - An extensive directory of
-    how-to guides for beginning entrepreneurs.
+-   [Work.com](http://www.work.com/) - An extensive directory of how-to guides for beginning entrepreneurs.
 
 ## Online Courses
-
 -   [EECI](http://www.eeci-institute.eu/index.php?p=GSC)
 -   [Udemy - Academy of You](http://www.udemy.com/)
 -   [The Open Academy](http://theopenacademy.com/)
@@ -94,11 +82,11 @@
     projects for DIY enthusiasts.
 
 ## Math Education
-
 -   [Art of Problem Solving](http://www.artofproblemsolving.com/Resources/index.php)
 -   [CEMC](http://www.cemc.uwaterloo.ca/)
 -   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
 -   [OpenCurriculum](http://www.opencurriculum.org/)
+-   [Mental Calculation]()
 
 ## Game based learning
 - [Resource Roundup](http://www.edutopia.org/game-based-learning-resource-roundup)
