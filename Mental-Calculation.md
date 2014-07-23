@@ -1,1 +1,8 @@
 * [Beat the Calculator](http://mathforum.org/k12/mathtips/beatcalc.html)
+* [Fast Arithmetic Tips](http://www.cut-the-knot.org/arithmetic/rapid/)
+* [Arithmetic Game](http://arithmetic.zetamac.com/)
+* [Arithmetic Problems](http://www.momonix.com/calc/)
+* [Mind Sports Olymiad](http://www.msoworld.com/)
+* [UCMAS - Mental Math Schools](http://www.ucmas.ca/)
+* [Trachtenberg Speed Math](http://speed-math.com/)
+* [Trachtenberg System](http://drtayeb.files.wordpress.com/2011/05/trachtenberg-system.pdf)
