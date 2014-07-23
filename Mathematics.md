@@ -4,7 +4,7 @@
 *   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
 *   [OpenCurriculum](http://www.opencurriculum.org/)
 *   [Wild About Math](http://wildaboutmath.com/)
-
+*   [Let's play Math](http://letsplaymath.net/)
 
 # Mental Calculation
 * [Beat the Calculator](http://mathforum.org/k12/mathtips/beatcalc.html)
