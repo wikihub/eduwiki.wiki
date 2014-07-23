@@ -4,6 +4,9 @@
 *   [wolframalpha.com](http://wolframalpha.com/) - a computational knowledge engine
 *   [OpenCurriculum](http://www.opencurriculum.org/)
 *   [Wild About Math](http://wildaboutmath.com/)
+
+# Weblogs
+* [Math Mama Writes](http://mathmamawrites.blogspot.ca/)
 *   [Let's play Math](http://letsplaymath.net/)
 
 # Mental Calculation
