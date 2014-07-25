@@ -1,2 +1,2 @@
-* [http://radxa.com/ Radxa]
-* [http://hardkernel.com/main/main.php ODROID]
+* [Radxa](http://radxa.com/)
+* [ODROID](http://hardkernel.com/main/main.php)
