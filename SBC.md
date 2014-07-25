@@ -1,4 +1,4 @@
-# Platform
+# Platforms
 
 * [Arduino - 16MHz - $30](http://www.arduino.cc/)
 * [Radxa - Quad 1.6GHz - $100](http://radxa.com/)
