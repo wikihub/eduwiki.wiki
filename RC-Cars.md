@@ -5,3 +5,6 @@
 * [GPS Guided R/C Car](http://www.diva-portal.org/smash/get/diva2:356729/FULLTEXT01.pdf)
 * [Vehicle Dynamics Test Bed](http://www-cdr.stanford.edu/dynamic/rccar/rccar.pdf)
 * [Autonomous R/C Car](http://fountain.isis.vanderbilt.edu/teaching/2006-sipher/rccarcontroller.pdf)
+
+# Shops
+* [Aircraft Spurce](http://www.aircraftspruce.ca/)
