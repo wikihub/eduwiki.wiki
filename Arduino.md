@@ -33,6 +33,10 @@
 * [Ardweeny](https://solarbotics.com/product/kardw/)
 * [One Chip Arduino](http://make.kosakalab.com/arduino/obaka/project-5/index_en.html)
 
+##Intel
+* [Galileo](http://www.intel.com/content/www/us/en/do-it-yourself/galileo-maker-quark-board.html)
+* [Edison](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html)
+
 ## PIC
 
 * [Pinguino](http://www.pinguino.cc/)
