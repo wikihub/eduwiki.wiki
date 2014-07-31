@@ -11,6 +11,7 @@
 * [Play-i](http://techcrunch.com/2013/12/06/play-i-raises-1-4m-from-the-crowd-for-toy-robots-that-make-programming-kid-friendly-will-hit-stores-near-you-next-summer/)
 * [Edison](https://www.kickstarter.com/projects/937295081/edison-fun-robotics-for-tomorrows-inventors)
 * [Sphero](http://www.gosphero.com/sphero-2-0/)
+* [Ollie](http://www.gosphero.com/ollie/)
 
 ## Self Balancing Robots
 * [Balanduino](http://www.balanduino.net)
