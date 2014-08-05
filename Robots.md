@@ -5,7 +5,6 @@
 * [Android+R/C](http://www.socsci.uci.edu/~jkrichma/ABR/)
 * [Android Arduino robots](http://42bots.com/)
 * [Android Arduino Connection Options](http://www.slideshare.net/Sudar/building-robotsusingandroidandarduino)
-* [Arduino Balancing Robot](http://www.instructables.com/id/2-Wheel-Self-Balancing-Robot-by-using-Arduino-and-/)
 * [Finch Robot](http://www.finchrobot.com/)
 * [Hummingbird Kit](http://www.hummingbirdkit.com/)
 * [Play-i](http://techcrunch.com/2013/12/06/play-i-raises-1-4m-from-the-crowd-for-toy-robots-that-make-programming-kid-friendly-will-hit-stores-near-you-next-summer/)
@@ -13,8 +12,12 @@
 * [Sphero](http://www.gosphero.com/sphero-2-0/)
 * [Ollie](http://www.gosphero.com/ollie/)
 
+## Simple Robots
+* [Duino Robots](http://www.duino-robotics.com/)
+
 ## Self Balancing Robots
 * [Balanduino](http://www.balanduino.net)
+* [Arduino Balancing Robot](http://www.instructables.com/id/2-Wheel-Self-Balancing-Robot-by-using-Arduino-and-/)
 
 ## Remote Control Cars
 * [MobotBTCar](http://www.mobot.es/MobotBTCar.html)
