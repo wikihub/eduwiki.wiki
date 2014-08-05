@@ -14,6 +14,7 @@
 
 ## Simple Robots
 * [Duino Robots](http://www.duino-robotics.com/)
+* [Serious Robotics](http://seriousrobotics.wordpress.com/)
 
 ## Self Balancing Robots
 * [Balanduino](http://www.balanduino.net)
