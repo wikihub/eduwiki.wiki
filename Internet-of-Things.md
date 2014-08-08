@@ -1,5 +1,4 @@
-# Groups
-* [Internet of Things, Waterloo](http://www.meetup.com/Internet-of-Things-Waterloo/) - [Twitter](https://twitter.com/iotWaterloo)
+* [IoT Big Page](http://startup88.com/internet-of-things/2013/10/28/internet-of-things-big-list-of-companies-products-devices-and-software-by-sectorsiddharth-khare-edited/1254)
 
 # Middlewares
 
@@ -21,3 +20,6 @@
 * [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
 * [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
 * [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
+
+# Groups
+* [Internet of Things, Waterloo](http://www.meetup.com/Internet-of-Things-Waterloo/) - [Twitter](https://twitter.com/iotWaterloo)
