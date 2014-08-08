@@ -18,6 +18,9 @@
 * [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
 * [IBM IoT Blog](http://ibminternetofthings.tumblr.com/)
 
+## SAP
+* [SAP IoT](http://www.sap.com/pc/tech/internet-of-things.html)
+
 ## PMC ThingWorx
 * [ThingWorx](http://www.ptc.com/product/thingworx)
 
