@@ -87,6 +87,7 @@
 * [OpenHAB](http://www.openhab.org/)
 * [Rogers](http://www.rogers.com/web/content/smart-home-monitoring-features)
 * [Russound](http://www.russound.com/)
+* [SmartThings](http://www.smartthings.com/)
 
 # Canada
 
