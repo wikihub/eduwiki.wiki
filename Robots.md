@@ -1,5 +1,6 @@
-# Forums
-* [Let's make robots](http://letsmakerobots.com)
+# App Stores
+* [Robot Shop App Store](http://www.robotshop.com/ca/en/robot-app-store.html)
+* [Robot App Store](http://www.robotappstore.com/homepage.aspx)
 
 # Platforms
 * [Android+R/C](http://www.socsci.uci.edu/~jkrichma/ABR/)
@@ -22,6 +23,9 @@
 
 ## Remote Control Cars
 * [MobotBTCar](http://www.mobot.es/MobotBTCar.html)
+
+# Forums
+* [Let's make robots](http://letsmakerobots.com)
 
 ## Research Centers
 * [Field Robotics Center](http://www.frc.ri.cmu.edu/)
