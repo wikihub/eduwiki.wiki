@@ -38,6 +38,7 @@
 * [The Thing Box](http://thethingbox.io/)
 
 ## Publications
+* [Unified Middleware for IoT](http://www.slideshare.net/honbozhou/unified-middleware-for-internet-of-things)
 * [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
 * [The Internet of Things: A Study in Hype, Reality, Disruption and Growth](http://www.vidyo.com/wp-content/uploads/The-Internet-of-Things-A-Study-in-Hype-Reality-Disruption-and-Growt....pdf)
 * [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
