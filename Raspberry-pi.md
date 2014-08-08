@@ -12,7 +12,11 @@
 # Projects
 * [Pi 3D Scanner](http://www.pi3dscan.com/)
 
+## Home Automation
+* [OpenRemote](http://www.openremote.org/display/docs/OpenRemote+2.0+How+To+-+Install+Controller+on+Raspberry+Pi)
+
 ## Robots
 * [BrickPi](http://www.dexterindustries.com/BrickPi/)
 * [GoPiGo](http://www.dexterindustries.com/GoPiGo.html)
 * [RPi Car](https://www.youtube.com/watch?v=LlFkybEQFFA&list=PLQVvvaa0QuDeJlgD1RX9_49tMLUxvIxF4)
+* [PiBorg](https://www.piborg.org/)
