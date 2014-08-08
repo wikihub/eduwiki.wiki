@@ -16,6 +16,9 @@
 ## Open Remote
 * [Open Remote](http://www.openremote.com/)
 
+## OpenHAB
+* [OpenHAB](http://www.openhab.org/)
+
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
 
@@ -74,6 +77,7 @@
 
 ## Home Automation
 * [Automated Home UK](http://www.automatedhome.co.uk/home-automation-technology-choices)
+* [OpenHAB](http://www.openhab.org/)
 
 # Canada
 
