@@ -15,7 +15,9 @@
 ## Qualcomm AllJoyn
 * [AllJoyn](https://www.alljoyn.org/)
 
-## Research
+## Publications
+* [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
+* [The Internet of Things: A Study in Hype, Reality, Disruption and Growth](http://www.vidyo.com/wp-content/uploads/The-Internet-of-Things-A-Study-in-Hype-Reality-Disruption-and-Growt....pdf)
 * [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
 * [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
 * [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
