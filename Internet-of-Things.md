@@ -61,6 +61,7 @@
 
 # Business
 * [Xively](https://xively.com/)
+** [Internet of School Things](http://www.iotschool.org/)
 
 # Canada
 
