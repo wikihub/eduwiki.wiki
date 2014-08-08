@@ -72,6 +72,9 @@
 * [Canary](https://www.indiegogo.com/projects/canary-the-first-smart-home-security-device-for-everyone)
 * [iCPooch](http://www.icpooch.com/)
 
+## Home Automation
+* [Automated Home UK](http://www.automatedhome.co.uk/home-automation-technology-choices)
+
 # Canada
 
 ## Waterloo Area
