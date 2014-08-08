@@ -5,6 +5,16 @@
 
 # Middlewares
 
+## Robot Operating System
+* [A Middleware for Intelligent Environments and the Internet of Things](http://www.eislab.net/publications/2010/UIC2010_preprint.pdf)
+* [ROS as a middleware to Internet of Things](revistas.unisinos.br/index.php/jacr/article/download/jacr.2012.../1515)
+
+## Qualcomm AllJoyn
+* [AllJoyn](https://www.alljoyn.org/)
+
+## Open Remote
+* [Open Remote](http://www.openremote.com/)
+
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
 
@@ -26,13 +36,6 @@
 
 ## PMC ThingWorx
 * [ThingWorx](http://www.ptc.com/product/thingworx)
-
-## Robot Operating System
-* [A Middleware for Intelligent Environments and the Internet of Things](http://www.eislab.net/publications/2010/UIC2010_preprint.pdf)
-* [ROS as a middleware to Internet of Things](revistas.unisinos.br/index.php/jacr/article/download/jacr.2012.../1515)
-
-## Qualcomm AllJoyn
-* [AllJoyn](https://www.alljoyn.org/)
 
 ## Residential Operating System
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
