@@ -24,6 +24,9 @@
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
 * Anousheh Ansari: Prodea co-founder and CEO 
 
+## Android
+* [Open Auto Alliance](http://www.openautoalliance.net/#about)
+ 
 ## Linux
 * [Automotive Grade Linux](https://automotive.linuxfoundation.org/)
 * [GENIVI](http://www.genivi.org/)
