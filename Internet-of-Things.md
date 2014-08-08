@@ -46,6 +46,12 @@
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
 * Anousheh Ansari: Prodea co-founder and CEO 
 
+## KNX
+* [KNX](http://www.knx.org/knx-en/index.php)
+
+## X10
+* [X10](http://www.x10.com/x10-basics.html)
+
 ## Android
 * [Open Auto Alliance](http://www.openautoalliance.net/#about)
  
