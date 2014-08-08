@@ -8,13 +8,17 @@
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
 
-## PMC ThingWorx
-* [ThingWorx](http://www.ptc.com/product/thingworx)
-
 ## Blackberry QNX
 * [Project Ion](http://el.blackberry.com/project-ion)
 * [QNX Software Systems Launches New Cloud Business to Power the Internet of Things](http://blogs.blackberry.com/2014/01/qnx-new-cloud-business/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+InsideBlackberry-TheOfficialBlackBerryBlog+%28Inside+BlackBerry+-+The+Official+BlackBerry+Blog%29)
 * [QNX Auto Blog](http://qnxauto.blogspot.ca/)
+
+## IBM
+* [IBM IoT recipes](https://developer.ibm.com/iot/)
+* [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
+
+## PMC ThingWorx
+* [ThingWorx](http://www.ptc.com/product/thingworx)
 
 ## Robot Operating System
 * [A Middleware for Intelligent Environments and the Internet of Things](http://www.eislab.net/publications/2010/UIC2010_preprint.pdf)
