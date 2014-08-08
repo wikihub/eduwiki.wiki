@@ -15,6 +15,7 @@
 
 ## Open Remote
 * [Open Remote](http://www.openremote.com/)
+* [OpenRemote Slides](http://www.slideshare.net/openremote/)
 
 ## OpenHAB
 * [OpenHAB](http://www.openhab.org/)
