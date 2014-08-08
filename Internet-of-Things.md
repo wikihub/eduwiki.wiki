@@ -1,4 +1,5 @@
 * [IoT Big Page](http://startup88.com/internet-of-things/2013/10/28/internet-of-things-big-list-of-companies-products-devices-and-software-by-sectorsiddharth-khare-edited/1254)
+* [IoT Software Guide](http://postscapes.com/internet-of-things-software-guide)
 
 # Middlewares
 
