@@ -85,6 +85,7 @@
 ## Home Automation
 * [Automated Home UK](http://www.automatedhome.co.uk/home-automation-technology-choices)
 * [OpenHAB](http://www.openhab.org/)
+* [Rogers](http://www.rogers.com/web/content/smart-home-monitoring-features)
 
 # Canada
 
