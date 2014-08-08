@@ -56,6 +56,9 @@
 * [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
 * [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
 
+# Business
+* [Xively](https://xively.com/)
+
 # Canada
 
 ## Waterloo Area
