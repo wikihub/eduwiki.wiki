@@ -16,6 +16,7 @@
 
 ## Residential Operating System
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
+* Anousheh Ansari: Prodea co-founder and CEO 
 
 ## Publications
 * [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
