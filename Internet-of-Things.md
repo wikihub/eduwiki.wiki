@@ -4,8 +4,12 @@
 
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
+
 ## PMC ThingWorx
 * [ThingWorx](http://www.ptc.com/product/thingworx)
+
+## Blackberry QNX
+* [QNX Software Systems Launches New Cloud Business to Power the Internet of Things](http://blogs.blackberry.com/2014/01/qnx-new-cloud-business/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+InsideBlackberry-TheOfficialBlackBerryBlog+%28Inside+BlackBerry+-+The+Official+BlackBerry+Blog%29)
 
 ## Robot Operating System
 * [A Middleware for Intelligent Environments and the Internet of Things](http://www.eislab.net/publications/2010/UIC2010_preprint.pdf)
@@ -25,5 +29,9 @@
 * [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
 * [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
 
-# Groups
+# Canada
+
+## Waterloo Area
 * [Internet of Things, Waterloo](http://www.meetup.com/Internet-of-Things-Waterloo/) - [Twitter](https://twitter.com/iotWaterloo)
+* [CaseSensitive](http://casesensitive.ca/)
+* []
