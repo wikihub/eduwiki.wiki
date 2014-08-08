@@ -31,6 +31,9 @@
 * [Automotive Grade Linux](https://automotive.linuxfoundation.org/)
 * [GENIVI](http://www.genivi.org/)
 
+## Riot OS
+* [Riot OS](http://www.riot-os.org/)
+
 ## Raspberry Pi
 * [The Thing Box](http://thethingbox.io/)
 
