@@ -25,6 +25,7 @@
 
 ## Linux
 * [Automotive Grade Linux](https://automotive.linuxfoundation.org/)
+* [GENIVI](http://www.genivi.org/)
 
 ## Publications
 * [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
