@@ -14,8 +14,9 @@
 * [QNX Auto Blog](http://qnxauto.blogspot.ca/)
 
 ## IBM
-* [IBM IoT recipes](https://developer.ibm.com/iot/)
+* [IBM IoT Recipes](https://developer.ibm.com/iot/)
 * [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
+* [IBM IoT Blog](http://ibminternetofthings.tumblr.com/)
 
 ## PMC ThingWorx
 * [ThingWorx](http://www.ptc.com/product/thingworx)
