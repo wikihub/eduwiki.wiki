@@ -18,6 +18,9 @@
 * [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
 * [IBM IoT Blog](http://ibminternetofthings.tumblr.com/)
 
+## GE Industrial Internet
+* [Industrial Internet](http://www.ge.com/stories/industrial-internet)
+
 ## SAP
 * [SAP IoT](http://www.sap.com/pc/tech/internet-of-things.html)
 
