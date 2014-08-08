@@ -2,6 +2,7 @@
 * [IoT Software Guide](http://postscapes.com/internet-of-things-software-guide)
 * [IoT Platforms](http://postscapes.com/internet-of-things-platforms)
 * [Lady Ada IoT](http://www.adafruit.com/blog/category/iot/)
+* [Postscapes](http://postscapes.com/)
 
 # Middlewares
 
@@ -65,6 +66,11 @@
 # Business
 * [Xively](https://xively.com/)
     * [Internet of School Things](http://www.iotschool.org/)
+* [Drug Infusion Pumps](http://electronicdesign.com/communications/internet-things-can-save-50000-lives-year)
+
+## Crowdfunding
+* [Canary](https://www.indiegogo.com/projects/canary-the-first-smart-home-security-device-for-everyone)
+* [iCPooch](http://www.icpooch.com/)
 
 # Canada
 
