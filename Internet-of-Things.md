@@ -3,9 +3,8 @@
 
 # Middlewares
 
-* [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
-* [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
-* [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
+## ThingWorx
+* [ThingWorx](http://www.ptc.com/product/thingworx)
 
 ## ROS
 * [A Middleware for Intelligent Environments and the Internet of Things](http://www.eislab.net/publications/2010/UIC2010_preprint.pdf)
@@ -13,3 +12,8 @@
 
 ## AllJoyn
 * [AllJoyn](https://www.alljoyn.org/)
+
+## Research
+* [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
+* [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
+* [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
