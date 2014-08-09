@@ -81,6 +81,7 @@
 # Business
 * [Xively](https://xively.com/)
     * [Internet of School Things](http://www.iotschool.org/)
+    * [The Business of the Internet of Things with Chad Jones](https://www.youtube.com/watch?v=Yd98Naz8jvQ)
 * [Drug Infusion Pumps](http://electronicdesign.com/communications/internet-things-can-save-50000-lives-year)
 
 ## Crowdfunding
