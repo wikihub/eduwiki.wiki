@@ -66,6 +66,10 @@
 ## Raspberry Pi
 * [The Thing Box](http://thethingbox.io/)
 
+## XBMC
+* [Add-on Development](http://wiki.xbmc.org/index.php?title=Add-on_development)
+* [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
+
 ## Publications
 * [Unified Middleware for IoT](http://www.slideshare.net/honbozhou/unified-middleware-for-internet-of-things)
 * [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
