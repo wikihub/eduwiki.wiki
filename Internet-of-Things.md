@@ -96,6 +96,10 @@
 * [SmartThings](http://www.smartthings.com/)
 * [Insteon](http://www.insteon.com/index.html)
 
+## Automation
+* [My Mobile HMI](http://www.mymobilehmi.com/)
+* [Triangle Research International](http://www.triplc.com/)
+
 # Canada
 
 ## Waterloo Area
