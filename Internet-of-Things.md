@@ -101,6 +101,9 @@
 * [Triangle Research International](http://www.triplc.com/)
 * [CSWorks - HTML5 HMI](http://www.controlsystemworks.com/)
 
+## Automotive
+* [QNX CAR Platform](http://www.qnx.com/developers/docs/qnxcar2/index.jsp?topic=%2Fcom.qnx.doc.qnxcar2.html5.guide%2Ftopic%2Fobtain_dev_tools.html)
+
 # Canada
 
 ## Waterloo Area
