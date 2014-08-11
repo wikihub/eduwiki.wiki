@@ -111,6 +111,7 @@
 * [HMTL5 WebWorks](http://developer.blackberry.com/html5/)
 * [Node RED](http://nodered.org/)
 * [CSWorks - HTML5 HMI](http://www.controlsystemworks.com/)
+* [WebRTC - Real Time Communication for Web](http://www.webrtc.org/)
 
 # Canada
 
