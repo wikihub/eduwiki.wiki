@@ -28,6 +28,7 @@
 * [Project Ion](http://el.blackberry.com/project-ion)
 * [QNX Software Systems Launches New Cloud Business to Power the Internet of Things](http://blogs.blackberry.com/2014/01/qnx-new-cloud-business/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+InsideBlackberry-TheOfficialBlackBerryBlog+%28Inside+BlackBerry+-+The+Official+BlackBerry+Blog%29)
 * [QNX Auto Blog](http://qnxauto.blogspot.ca/)
+* [HMTL5 WebWorks](http://developer.blackberry.com/html5/)
 
 ## IBM
 * [IBM IoT Recipes](https://developer.ibm.com/iot/)
