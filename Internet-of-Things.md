@@ -99,6 +99,7 @@
 ## Automation
 * [My Mobile HMI](http://www.mymobilehmi.com/)
 * [Triangle Research International](http://www.triplc.com/)
+* [CSWorks - HTML5 HMI](http://www.controlsystemworks.com/)
 
 # Canada
 
