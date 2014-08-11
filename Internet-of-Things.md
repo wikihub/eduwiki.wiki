@@ -106,6 +106,12 @@
 ## Automotive
 * [QNX CAR Platform](http://www.qnx.com/developers/docs/qnxcar2/index.jsp?topic=%2Fcom.qnx.doc.qnxcar2.html5.guide%2Ftopic%2Fobtain_dev_tools.html)
 
+# Web Based
+* [QNX Car Platform](http://www.qnx.com/developers/docs/qnxcar2/index.jsp)
+* [HMTL5 WebWorks](http://developer.blackberry.com/html5/)
+* [Node RED](http://nodered.org/)
+* [CSWorks - HTML5 HMI](http://www.controlsystemworks.com/)
+
 # Canada
 
 ## Waterloo Area
