@@ -140,6 +140,9 @@
 - [Simulink](http://www.mathworks.com/matlabcentral/fileexchange/30277-embedded-coder-target-for-arduino)
 - [Firefly](http://fireflyexperiments.com/)
 - [NewSoftSerial](http://arduiniana.org/libraries/newsoftserial/)
+- Javascript
+    - [NodeBots](http://nodebots.io/)
+    - [Arduino NodeJS Workshop](http://node-ardx.org/)
 
 ## Wireless
 
@@ -204,4 +207,3 @@
 *  [http://www.hvwtech.com](http://www.hvwtech.com)
 *  [http://timewitharduino.com/](http://timewitharduino.com/)
 *  [http://www.canakit.com](http://www.canakit.com)
-
