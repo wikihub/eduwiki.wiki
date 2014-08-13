@@ -38,7 +38,6 @@
 * [IBM IoT Blog](http://ibminternetofthings.tumblr.com/)
 * [Node RED, JeeNodes and Open Energy Monitor](https://www.ibm.com/developerworks/community/blogs/B-Fool/entry/home_automation_with_node_red_jeenodes_and_the_oen_energy_monitor_project?lang=en)
 
-
 ## GE Industrial Internet
 * [Industrial Internet](http://www.ge.com/stories/industrial-internet)
 
@@ -47,16 +46,6 @@
 
 ## PMC ThingWorx
 * [ThingWorx](http://www.ptc.com/product/thingworx)
-
-## Residential Operating System
-* [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
-* Anousheh Ansari: Prodea co-founder and CEO 
-
-## KNX
-* [KNX](http://www.knx.org/knx-en/index.php)
-
-## X10
-* [X10](http://www.x10.com/x10-basics.html)
 
 ## Android
 * [Open Auto Alliance](http://www.openautoalliance.net/#about)
@@ -122,6 +111,15 @@
 ## Plex
 * [Plex TV](https://plex.tv/)
 
+## Residential Operating System
+* [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
+* Anousheh Ansari: Prodea co-founder and CEO 
+
+## KNX
+* [KNX](http://www.knx.org/knx-en/index.php)
+
+## X10
+* [X10](http://www.x10.com/x10-basics.html)
 
 # Canada
 
