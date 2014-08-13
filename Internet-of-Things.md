@@ -115,6 +115,7 @@
 ## Residential Operating System
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
 * Anousheh Ansari: Prodea co-founder and CEO 
+* [du Media Lab’s Anayou and Prodea Systems today unveiled “nxt”](http://du.ae/about/media-centre/newsdetail/nxt)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
