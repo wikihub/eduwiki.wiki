@@ -31,6 +31,7 @@
 * [QNX Auto Blog](http://qnxauto.blogspot.ca/)
 * [HMTL5 WebWorks](http://developer.blackberry.com/html5/)
 * [BlackBerry on GitHub](http://blackberry.github.io/)
+* [CrackBerry](http://crackberry.com/)
 
 ## IBM
 * [IBM IoT Recipes](https://developer.ibm.com/iot/)
