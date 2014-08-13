@@ -102,12 +102,22 @@
 * [Insteon](http://www.insteon.com/index.html)
 * [Smart TV Alliance](http://www.smarttv-alliance.org/)
 
+## KNX
+* [KNX](http://www.knx.org/knx-en/index.php)
+
+## X10
+* [X10](http://www.x10.com/x10-basics.html)
+
+# Media Servers
 ## XBMC
 * [Add-on Development](http://wiki.xbmc.org/index.php?title=Add-on_development)
 * [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
 * [XBMC Commander](http://xbmc-commander.com/index.php)
 * [Chorus](https://github.com/jez500/chorus)
 * [CEC over HDMI](http://elinux.org/CEC_(Consumer_Electronics_Control)_over_HDMI)
+
+## Chromecast
+* [Chromecast](http://www.google.ca/chrome/devices/chromecast/)
 
 ## Plex
 * [Plex TV](https://plex.tv/)
@@ -121,11 +131,6 @@
 * [Prodea Powers My-HD Next Generation Services throughout the Middle East and North Africa](http://www.richdubai.com/prodea-powers-my-hd-next-generation-services-throughout-the-middle-east-and-north-africa/)
 * [NXT GITEX Launch](http://www.slideshare.net/cacophonix1984/short-nxt-gitex-launch-v15)
 
-## KNX
-* [KNX](http://www.knx.org/knx-en/index.php)
-
-## X10
-* [X10](http://www.x10.com/x10-basics.html)
 
 # Canada
 
