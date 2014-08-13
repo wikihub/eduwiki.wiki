@@ -119,6 +119,7 @@
 * [NXT demo in Dubai - Part 1](https://www.youtube.com/watch?v=b1oWovSYgUc)
 * [NXT demo in Dubai - Part 2](https://www.youtube.com/watch?v=Lceghygplo0)
 * [Prodea Powers My-HD Next Generation Services throughout the Middle East and North Africa](http://www.richdubai.com/prodea-powers-my-hd-next-generation-services-throughout-the-middle-east-and-north-africa/)
+* [NXT GITEX Launch](http://www.slideshare.net/cacophonix1984/short-nxt-gitex-launch-v15)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
