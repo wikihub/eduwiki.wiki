@@ -100,6 +100,7 @@
 * [Russound](http://www.russound.com/)
 * [SmartThings](http://www.smartthings.com/)
 * [Insteon](http://www.insteon.com/index.html)
+* [Smart TV Alliance](http://www.smarttv-alliance.org/)
 
 ## Automation
 * [My Mobile HMI](http://www.mymobilehmi.com/)
