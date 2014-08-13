@@ -107,6 +107,7 @@
 * [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
 * [XBMC Commander](http://xbmc-commander.com/index.php)
 * [Chorus](https://github.com/jez500/chorus)
+* [CEC over HDMI](http://elinux.org/CEC_(Consumer_Electronics_Control)_over_HDMI)
 
 ## Plex
 * [Plex TV](https://plex.tv/)
