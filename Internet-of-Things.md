@@ -75,6 +75,7 @@
 * [Add-on Development](http://wiki.xbmc.org/index.php?title=Add-on_development)
 * [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
 * [XBMC Commander](http://xbmc-commander.com/index.php)
+* [Chorus](https://github.com/jez500/chorus)
 
 ## Publications
 * [Unified Middleware for IoT](http://www.slideshare.net/honbozhou/unified-middleware-for-internet-of-things)
