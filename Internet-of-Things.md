@@ -115,6 +115,7 @@
 * [XBMC Commander](http://xbmc-commander.com/index.php)
 * [Chorus](https://github.com/jez500/chorus)
 * [CEC over HDMI](http://elinux.org/CEC_(Consumer_Electronics_Control)_over_HDMI)
+* [XBMC on BB10](http://crackberry.com/android-runtime-bb10-more-meets-eye)
 
 ## Chromecast
 * [Chromecast](http://www.google.ca/chrome/devices/chromecast/)
