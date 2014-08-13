@@ -71,12 +71,6 @@
 ## Raspberry Pi
 * [The Thing Box](http://thethingbox.io/)
 
-## XBMC
-* [Add-on Development](http://wiki.xbmc.org/index.php?title=Add-on_development)
-* [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
-* [XBMC Commander](http://xbmc-commander.com/index.php)
-* [Chorus](https://github.com/jez500/chorus)
-
 ## Publications
 * [Unified Middleware for IoT](http://www.slideshare.net/honbozhou/unified-middleware-for-internet-of-things)
 * [The Beginners Guide to IoT](http://www.slideshare.net/RobinPowered/the-beginners-guide-to-the-internet-of-things-31484513)
@@ -95,15 +89,6 @@
 * [Canary](https://www.indiegogo.com/projects/canary-the-first-smart-home-security-device-for-everyone)
 * [iCPooch](http://www.icpooch.com/)
 
-## Home Automation
-* [Automated Home UK](http://www.automatedhome.co.uk/home-automation-technology-choices)
-* [OpenHAB](http://www.openhab.org/)
-* [Rogers](http://www.rogers.com/web/content/smart-home-monitoring-features)
-* [Russound](http://www.russound.com/)
-* [SmartThings](http://www.smartthings.com/)
-* [Insteon](http://www.insteon.com/index.html)
-* [Smart TV Alliance](http://www.smarttv-alliance.org/)
-
 ## Automation
 * [My Mobile HMI](http://www.mymobilehmi.com/)
 * [Triangle Research International](http://www.triplc.com/)
@@ -118,6 +103,25 @@
 * [Node RED](http://nodered.org/)
 * [CSWorks - HTML5 HMI](http://www.controlsystemworks.com/)
 * [WebRTC - Real Time Communication for Web](http://www.webrtc.org/)
+
+# Home Automation
+* [Automated Home UK](http://www.automatedhome.co.uk/home-automation-technology-choices)
+* [OpenHAB](http://www.openhab.org/)
+* [Rogers](http://www.rogers.com/web/content/smart-home-monitoring-features)
+* [Russound](http://www.russound.com/)
+* [SmartThings](http://www.smartthings.com/)
+* [Insteon](http://www.insteon.com/index.html)
+* [Smart TV Alliance](http://www.smarttv-alliance.org/)
+
+## XBMC
+* [Add-on Development](http://wiki.xbmc.org/index.php?title=Add-on_development)
+* [XBMCSwift](http://xbmcswift2.readthedocs.org/en/latest/)
+* [XBMC Commander](http://xbmc-commander.com/index.php)
+* [Chorus](https://github.com/jez500/chorus)
+
+## Plex
+* [Plex TV](https://plex.tv/)
+
 
 # Canada
 
