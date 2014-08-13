@@ -118,6 +118,7 @@
 * [du Media Lab’s Anayou and Prodea Systems today unveiled “nxt”](http://du.ae/about/media-centre/newsdetail/nxt)
 * [NXT demo in Dubai - Part 1](https://www.youtube.com/watch?v=b1oWovSYgUc)
 * [NXT demo in Dubai - Part 2](https://www.youtube.com/watch?v=Lceghygplo0)
+* [Prodea Powers My-HD Next Generation Services throughout the Middle East and North Africa](http://www.richdubai.com/prodea-powers-my-hd-next-generation-services-throughout-the-middle-east-and-north-africa/)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
