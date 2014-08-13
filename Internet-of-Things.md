@@ -116,6 +116,8 @@
 * [Prodea's ROS platform](http://www.prodea.com/platform/explore-ros)
 * Anousheh Ansari: Prodea co-founder and CEO 
 * [du Media Lab’s Anayou and Prodea Systems today unveiled “nxt”](http://du.ae/about/media-centre/newsdetail/nxt)
+* [NXT demo in Dubai - Part 1](https://www.youtube.com/watch?v=b1oWovSYgUc)
+* [NXT demo in Dubai - Part 2](https://www.youtube.com/watch?v=Lceghygplo0)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
