@@ -36,6 +36,9 @@
 * [BlackBerry on GitHub](http://blackberry.github.io/)
 * [CrackBerry](http://crackberry.com/)
 
+## Microsoft
+* [Microsoft names the 10 startups participating in its home-automation accelerator](http://www.zdnet.com/microsoft-names-the-10-startups-participating-in-its-home-automation-accelerator-7000032586/)
+
 ## IBM
 * [IBM IoT Recipes](https://developer.ibm.com/iot/)
 * [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
