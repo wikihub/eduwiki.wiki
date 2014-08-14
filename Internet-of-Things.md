@@ -111,6 +111,7 @@
 * [Smart TV Alliance](http://www.smarttv-alliance.org/)
 * [icontrol](http://www.icontrol.com/)
 * [Connected Home World](http://www.connectedhomeworld.com/)
+* [Allseen Alliance](https://allseenalliance.org/)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
