@@ -21,6 +21,9 @@
 ## OpenHAB
 * [OpenHAB](http://www.openhab.org/)
 
+## OpenHome
+* [OpenHome](http://www.icontrol.com/developers/#partner)
+
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
 * [Smart and Connected Vehicle](http://tf.nist.gov/seminars/WSTS/PDFs/1-0_Cisco_FBonomi_ConnectedVehicles.pdf)
@@ -102,6 +105,7 @@
 * [SmartThings](http://www.smartthings.com/)
 * [Insteon](http://www.insteon.com/index.html)
 * [Smart TV Alliance](http://www.smarttv-alliance.org/)
+* [icontrol](http://www.icontrol.com/)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
