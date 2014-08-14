@@ -35,6 +35,7 @@
 * [HMTL5 WebWorks](http://developer.blackberry.com/html5/)
 * [BlackBerry on GitHub](http://blackberry.github.io/)
 * [CrackBerry](http://crackberry.com/)
+* [Jam Community](http://developer.blackberry.com/jamcommunity/groups)
 
 ## Microsoft
 * [Microsoft names the 10 startups participating in its home-automation accelerator](http://www.zdnet.com/microsoft-names-the-10-startups-participating-in-its-home-automation-accelerator-7000032586/)
@@ -109,6 +110,7 @@
 * [Insteon](http://www.insteon.com/index.html)
 * [Smart TV Alliance](http://www.smarttv-alliance.org/)
 * [icontrol](http://www.icontrol.com/)
+* [Connected Home World](http://www.connectedhomeworld.com/)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
