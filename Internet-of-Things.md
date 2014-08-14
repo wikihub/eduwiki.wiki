@@ -39,6 +39,10 @@
 
 ## Microsoft
 * [Microsoft names the 10 startups participating in its home-automation accelerator](http://www.zdnet.com/microsoft-names-the-10-startups-participating-in-its-home-automation-accelerator-7000032586/)
+* [Microsoft consolidates its startup outreach programs](http://www.zdnet.com/microsoft-consolidates-its-startup-outreach-programs-7000017279/)
+* [HomeOS](http://www.cnet.com/news/microsoft-forges-ahead-with-new-home-automation-os/)
+* [Microsoft, R2 Studios](http://www.zdnet.com/microsoft-r2-studios-the-home-automation-connection-7000009337/)
+
 
 ## IBM
 * [IBM IoT Recipes](https://developer.ibm.com/iot/)
@@ -112,6 +116,7 @@
 * [icontrol](http://www.icontrol.com/)
 * [Connected Home World](http://www.connectedhomeworld.com/)
 * [Allseen Alliance](https://allseenalliance.org/)
+* [Tigerdirect](http://www.tigerdirect.ca/applications/category/category_tlc.asp?CatId=4735)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
