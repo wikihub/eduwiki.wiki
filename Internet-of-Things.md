@@ -117,6 +117,7 @@
 * [Connected Home World](http://www.connectedhomeworld.com/)
 * [Allseen Alliance](https://allseenalliance.org/)
 * [Tigerdirect](http://www.tigerdirect.ca/applications/category/category_tlc.asp?CatId=4735)
+* [Yetu](http://www.yetu.de/)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
