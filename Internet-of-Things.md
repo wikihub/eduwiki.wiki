@@ -120,7 +120,7 @@
 * [Yetu](http://www.yetu.de/)
 
 ## Samsung
-* [https://www.youtube.com/watch?v=5DQfhdK5qMw SmartThings at CES2014]
+* [SmartThings at CES2014](https://www.youtube.com/watch?v=5DQfhdK5qMw)
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
 
