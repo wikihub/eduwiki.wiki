@@ -1,5 +1,8 @@
 * [http://www.stepanovpapers.com/ Collection of Alex Stepanov's papers]
 
+= Marketplace =
+* [https://algorithmia.com/ Algorithmia]
+
 = Agile Development =
 * [http://www.objectmentor.com/index.html Object Mentor]
 
