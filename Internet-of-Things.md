@@ -119,6 +119,8 @@
 * [Tigerdirect](http://www.tigerdirect.ca/applications/category/category_tlc.asp?CatId=4735)
 * [Yetu](http://www.yetu.de/)
 
+## Samsung
+* [https://www.youtube.com/watch?v=5DQfhdK5qMw SmartThings at CES2014]
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
 
