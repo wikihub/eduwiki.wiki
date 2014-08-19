@@ -121,6 +121,7 @@
 
 ## Samsung
 * [SmartThings at CES2014](https://www.youtube.com/watch?v=5DQfhdK5qMw)
+* [Will it stay open?](http://spectrum.ieee.org/tech-talk/computing/networks/samsung-purchase-raises-questions-about-the-openess-of-the-internet-of-things)
 
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
