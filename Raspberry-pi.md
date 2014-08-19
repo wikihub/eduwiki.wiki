@@ -14,6 +14,7 @@
 
 ## Home Automation
 * [OpenRemote](http://www.openremote.org/display/docs/OpenRemote+2.0+How+To+-+Install+Controller+on+Raspberry+Pi)
+* [UniPi](http://techcrunch.com/2014/08/19/unipi-is-a-powerful-board-that-can-control-your-smart-home/)
 
 ## Robots
 * [BrickPi](http://www.dexterindustries.com/BrickPi/)
