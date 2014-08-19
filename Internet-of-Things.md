@@ -118,6 +118,7 @@
 * [Allseen Alliance](https://allseenalliance.org/)
 * [Tigerdirect](http://www.tigerdirect.ca/applications/category/category_tlc.asp?CatId=4735)
 * [Yetu](http://www.yetu.de/)
+* [Iris](http://www.lowes.com/cd_What+Is+Iris_695688710_)
 
 ## Samsung
 * [SmartThings at CES2014](https://www.youtube.com/watch?v=5DQfhdK5qMw)
