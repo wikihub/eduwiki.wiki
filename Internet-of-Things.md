@@ -119,6 +119,7 @@
 * [Tigerdirect](http://www.tigerdirect.ca/applications/category/category_tlc.asp?CatId=4735)
 * [Yetu](http://www.yetu.de/)
 * [Iris](http://www.lowes.com/cd_What+Is+Iris_695688710_)
+* [Peq](http://www.greentechmedia.com/articles/read/best-buy-jumps-into-home-automation-with-startup-peq)
 
 ## Samsung
 * [SmartThings at CES2014](https://www.youtube.com/watch?v=5DQfhdK5qMw)
