@@ -7,6 +7,8 @@
 -   [khanacademy.org](http://khanacademy.org/)- video lectures
 -   [OpenCurriculum](http://www.opencurriculum.org/)
 -   [ted.com](http://ted.com/)- lectures by smart people
+-   [Brilliant.org](http://brilliant.org/)
+-   [Function Space](http://functionspace.org/)
 -   [academicearth.org](http://www.academicearth.org/) - classroom lectures
 -   [freerice.com](http://freerice.com/) - expand your vocabulary while feeding the hungry
 -   [lizardpoint.com](http://lizardpoint.com/)- a collection of geography quizzes
