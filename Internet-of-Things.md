@@ -3,6 +3,7 @@
 * [IoT Platforms](http://postscapes.com/internet-of-things-platforms)
 * [Lady Ada IoT](http://www.adafruit.com/blog/category/iot/)
 * [Postscapes](http://postscapes.com/)
+* [Diary of Things](http://diaryofthings.com/)
 
 # Middlewares
 
