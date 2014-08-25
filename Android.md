@@ -1,4 +1,4 @@
-# Hardware platform
+# Hardware platforms
 * [Project Ara](http://www.projectara.com/)
 * [Linaro](http://www.linaro.org/)
 * [PhoneBlocks](https://phonebloks.com/en)
