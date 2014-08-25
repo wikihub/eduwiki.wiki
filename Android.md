@@ -1,5 +1,6 @@
 # Hardware platform
 * [Project Ara](http://www.projectara.com/)
+* [Linaro](http://www.linaro.org/)
 * [PhoneBlocks](https://phonebloks.com/en)
 * [MakewithMOTO](https://www.youtube.com/user/MAKEwithMOTO)
 
