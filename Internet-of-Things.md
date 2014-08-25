@@ -25,7 +25,7 @@
 ## OpenHome
 * [OpenHome](http://www.icontrol.com/developers/#partner)
 
-## Linaro
+## Android
 * [Linaro](http://www.linaro.org/)
 
 ## Cisco
