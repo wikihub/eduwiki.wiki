@@ -17,6 +17,7 @@
 * [[3D]]
 * [[Automotive Software]]
 * [[Numerical Computation]]
+* [[Open Source]]
 * [[Software Development]]
 * [[Tips]]
 * [http://www.philocomp.net/home.htm PhiloComp]
