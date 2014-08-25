@@ -25,6 +25,9 @@
 ## OpenHome
 * [OpenHome](http://www.icontrol.com/developers/#partner)
 
+## Linaro
+* [Linaro](http://www.linaro.org/)
+
 ## Cisco
 * [IoT](http://blogs.cisco.com/tag/iot)
 * [Smart and Connected Vehicle](http://tf.nist.gov/seminars/WSTS/PDFs/1-0_Cisco_FBonomi_ConnectedVehicles.pdf)
