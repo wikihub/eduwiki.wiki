@@ -40,6 +40,7 @@
 * [BlackBerry on GitHub](http://blackberry.github.io/)
 * [CrackBerry](http://crackberry.com/)
 * [Jam Community](http://developer.blackberry.com/jamcommunity/groups)
+* [Who'd have picked a Blackberry for the Internet of Things](http://www.itnews.com.au/BlogEntry/391331,whod-have-picked-a-blackberry-for-the-internet-of-things.aspx)
 
 ## Microsoft
 * [Microsoft names the 10 startups participating in its home-automation accelerator](http://www.zdnet.com/microsoft-names-the-10-startups-participating-in-its-home-automation-accelerator-7000032586/)
