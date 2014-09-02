@@ -14,6 +14,9 @@
 ## Qualcomm AllJoyn
 * [AllJoyn](https://www.alljoyn.org/)
 
+## Broadcom
+* [WICED](http://www.broadcom.com/products/wiced/)
+
 ## Open Remote
 * [Open Remote](http://www.openremote.com/)
 * [OpenRemote Slides](http://www.slideshare.net/openremote/)
