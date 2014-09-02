@@ -89,6 +89,8 @@
 * [Middleware for Robotics: A Survey](http://faculty.uaeu.ac.ae/Nader_M/papers/RAM2008.pdf)
 * [Middleware: Middleware Challenges and Approaches for Wireless Sensor Networks](https://swebok.org/csdl/mags/ds/2006/03/o3001.pdf)
 * [Challenges in Middleware Solutions for the Internet of Things](http://faculty.uaeu.ac.ae/nader_m/papers/CTS2012_IoT.pdf)
+* [IoT Comic Book](http://www.alexandra.dk/uk/expertise/publications/documents/iot_comic_book.pdf)
+* [The Internet of Things: New Horizons](http://www.internet-of-things-research.eu/pdf/IERC_Cluster_Book_2012_WEB.pdf)
 
 # Business
 * [Xively](https://xively.com/)
