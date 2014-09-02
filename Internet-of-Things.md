@@ -138,6 +138,9 @@
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
 
+## Microsoft
+* [A closer look at Microsoft’s Cortana’s bid to take over the smart home](http://www.itproportal.com/2014/07/17/a-closer-look-at-microsofts-cortanas-bid-to-take-over-the-smart-home/)
+
 ## X10
 * [X10](http://www.x10.com/x10-basics.html)
 
