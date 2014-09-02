@@ -51,7 +51,6 @@
 * [HomeOS](http://www.cnet.com/news/microsoft-forges-ahead-with-new-home-automation-os/)
 * [Microsoft, R2 Studios](http://www.zdnet.com/microsoft-r2-studios-the-home-automation-connection-7000009337/)
 
-
 ## IBM
 * [IBM IoT Recipes](https://developer.ibm.com/iot/)
 * [IBM IoT](http://www-01.ibm.com/software/info/internet-of-things/)
@@ -76,6 +75,9 @@
 
 ## Riot OS
 * [Riot OS](http://www.riot-os.org/)
+
+## HyperCat
+* [HyperCat](http://www.hypercat.io/)
 
 ## Raspberry Pi
 * [The Thing Box](http://thethingbox.io/)
