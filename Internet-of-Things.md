@@ -134,7 +134,7 @@
 ## Samsung
 * [SmartThings at CES2014](https://www.youtube.com/watch?v=5DQfhdK5qMw)
 * [Will it stay open?](http://spectrum.ieee.org/tech-talk/computing/networks/samsung-purchase-raises-questions-about-the-openess-of-the-internet-of-things)
-
+* [Samsung accelerates Internet of Things plans with Smart Home SDK and safety services](http://www.itproportal.com/2014/09/01/samsung-accelerates-internet-things-plans-smart-home-sdk-and-safety-services/)
 ## KNX
 * [KNX](http://www.knx.org/knx-en/index.php)
 
