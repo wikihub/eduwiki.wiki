@@ -1,6 +1,9 @@
-## Writing papers
+# Papers
 * [Plain Text Papers Pandoc](http://kieranhealy.org/blog/archives/2014/01/23/plain-text/)
 * [Rendering Markdown, Asciidoc and Friends automatically while Editing](http://noone.org/blog/English/Computer/Web/Rendering%20Markdown,%20Asciidoc%20and%20Friends%20automatically%20while%20Editing.futile)
+
+# Documents
+* [DocumentUp](http://documentup.com/)
 
 ## Editors
 * [Hallo](http://hallojs.org/)
