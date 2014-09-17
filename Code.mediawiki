@@ -3,6 +3,7 @@
 ** [[ Dart ]]
 ** [[ Java ]]
 ** [[ JavaScript ]]
+** [[ Julia ]]
 ** [[ Mathematica]]
 ** [[ MATLAB ]]
 ** [[ Maple ]]
