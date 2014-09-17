@@ -52,3 +52,8 @@
 * [https://notebookcloud.appspot.com Notebook Cloud]
 * [http://www.windowsazure.com/en-us/documentation/articles/virtual-machines-python-ipython-notebook/ IPython on Windows Azure]
 * [http://www.picloud.com/ picloud]
+
+= Code Generation =
+* [http://nuitka.net/pages/overview.html Nuitka]
+* [http://cython.org/ Cython]
+* [http://nedbatchelder.com/code/cog/ Cog]
