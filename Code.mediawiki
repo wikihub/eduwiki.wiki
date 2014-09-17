@@ -10,6 +10,7 @@
 ** [[ Python ]]
 ** [[Sage]]
 ** [[Scilab]]
+** [http://www.rust-lang.org/ Rust]
 ** [[Web Programming]]
 ** [http://learnxinyminutes.com/ Learn X in Y minutes]
 * Operating Systems
