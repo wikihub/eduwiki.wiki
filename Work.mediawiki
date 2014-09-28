@@ -1,3 +1,5 @@
+* [[Startup]]
+
 = Resume =
 * [http://www.linkedin.com Build your profile on LinkedIn]
 * [http://www.lifehack.org/articles/work/10-words-avoid-your-resume.html 10 Words to Avoid on Your Resume]
@@ -35,10 +37,6 @@
 * [http://www.topcoder.com/ TopCoder]
 * [https://www.airbnb.ca/ Airbnb]
 * [https://relayrides.com/ RelayRides]
-
-= Startups =
-* [http://www.youtube.com/watch?v=KOytubycHOg Airbnb 1]
-* [http://www.youtube.com/watch?v=VZ1fC6kAg5k Airbnb 2]
 
 = Canada =
 * [http://www.hatch.ca/Careers/default.htm Hatch] 
