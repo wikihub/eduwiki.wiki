@@ -8,6 +8,13 @@
 * [Shenasa](http://www.shenasaco.com/)
 * [Paresh](http://www.paresh.org/)
 
+## Conferences
+* [TEDx Kish 2015](http://www.ted.com/tedx/events/11215)
+* [TEDx Tehran 2014](http://www.ted.com/tedx/events/11839)
+* [Slush Tehran 2014](http://www.slush.org/world/tehran/)
+* [Tehran Startup Weekend](http://tehran.startupweekend.org/)
+* [Bridge 2014](http://www.bridge2014.org/)
+
 ## Podcast
 * [Startupcast](https://soundcloud.com/hadifarnoud/startupcast-episode-one)
 * [Startups in Iran](http://www.shenoto.com/post/459)
