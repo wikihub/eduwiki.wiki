@@ -30,3 +30,6 @@
 * [Startups in Iran](http://www.shenoto.com/post/459)
 * [Binam Podcast](http://binamcast.ir/)
 * [Amir Tehrani](https://soundcloud.com/amirmehrani)
+
+## Weblogs
+* [Mohsen Malayeri](http://blog.malayeri.me/)
