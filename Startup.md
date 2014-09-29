@@ -22,7 +22,8 @@
 * [Tehran Startup Weekend](http://tehran.startupweekend.org/)
 * [Bridge 2014](http://www.bridge2014.org/)
  
-## Podcast
+## Media
+* [StartupTV](http://startuptv.ir/)
 * [Startupcast](https://soundcloud.com/hadifarnoud/startupcast-episode-one)
 * [Startups in Iran](http://www.shenoto.com/post/459)
 * [Binam Podcast](http://binamcast.ir/)
