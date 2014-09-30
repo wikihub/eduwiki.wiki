@@ -1,6 +1,6 @@
 # Iran
 * [Iran Tech Hub](http://www.irantechhub.com/startupcast-and-karya/)
-* [Wiseup](http://wiseup.ir/)
+* [Wise up](http://wiseup.ir/)
 * [Dr. Startup](http://drstartup.ir/)
 * [Karya](http://karya.ir/)
 * [Khoshfekri](http://www.khoshfekri.com/)
