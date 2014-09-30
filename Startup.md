@@ -6,7 +6,8 @@
 * [Khoshfekri](http://www.khoshfekri.com/)
 * [Shenasa](http://www.shenasaco.com/)
 * [Paresh](http://www.paresh.org/)
- 
+* [Bayan](http://contest.bayan.ir/fa/)
+
 ## Venture Capital
 * [Sharif VC](http://www.sharifvc.ir/)
 * [Simorgh VC](http://simvest.ir/)
