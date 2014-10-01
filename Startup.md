@@ -16,6 +16,7 @@
 * [Avatech](http://avatech.ir/en/)
 * [DMOND Innovation Group](http://www.dmondgroup.com/)
 * [Fantazio](http://fantazio.com/)
+* [Ideas Bazaar](http://ideasbazaar.ir/)
 
 ## Conferences
 * [TEDx Kish 2015](http://www.ted.com/tedx/events/11215)
