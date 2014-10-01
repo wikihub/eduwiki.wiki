@@ -6,7 +6,6 @@
 * [Khoshfekri](http://www.khoshfekri.com/)
 * [Shenasa](http://www.shenasaco.com/)
 * [Paresh](http://www.paresh.org/)
-* [Bayan](http://contest.bayan.ir/fa/)
 
 ## Venture Capital
 * [Sharif VC](http://www.sharifvc.ir/)
@@ -16,6 +15,9 @@
 * [Avatech](http://avatech.ir/en/)
 * [DMOND Innovation Group](http://www.dmondgroup.com/)
 * [Fantazio](http://fantazio.com/)
+
+## Competitions
+* [Bayan](http://contest.bayan.ir/fa/)
 * [Ideas Bazaar](http://ideasbazaar.ir/)
 
 ## Conferences
