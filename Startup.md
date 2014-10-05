@@ -19,6 +19,7 @@
 ## Competitions
 * [Bayan](http://contest.bayan.ir/fa/)
 * [Ideas Bazaar](http://ideasbazaar.ir/)
+* [Idea to Business in 30 Hours](http://uastartup.ir/)
 
 ## Conferences
 * [TEDx Kish 2015](http://www.ted.com/tedx/events/11215)
