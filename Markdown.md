@@ -24,6 +24,10 @@
 ## Blog
 * [Installing Jekyll on Windows](http://thedustytome.blogspot.ca/2014/02/getting-jekyll-up-and-running-on-windows.html)
 
+## Web
+* [Poole](https://bitbucket.org/obensonne/poole)
+* [jemdoc](http://jemdoc.jaboc.net/index.html)
+
 ## Themes
 * [Markdown CSS themes](https://github.com/jasonm23/markdown-css-themes)
 
