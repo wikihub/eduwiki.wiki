@@ -33,6 +33,7 @@
 * [http://tug.org/ TeX Users Group ]
 * [http://texblog.net/ TeXblog ]
 * [http://www.mitchr.me/SS/refc/media/refc_latex.pdf LaTeX reference card]
+* [http://faculty.washington.edu/gyollin/docs/Latex.pdf LaTeX, Lyx and knitr]
 
 = Collaborative Writing =
 * [https://www.writelatex.com/ writeLaTeX]
