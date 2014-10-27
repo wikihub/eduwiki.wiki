@@ -34,6 +34,10 @@
 * [http://texblog.net/ TeXblog ]
 * [http://www.mitchr.me/SS/refc/media/refc_latex.pdf LaTeX reference card]
 * [http://faculty.washington.edu/gyollin/docs/Latex.pdf LaTeX, Lyx and knitr]
+* How make a LaTeX document look like a Word document:
+** Use XeLaTeX
+** [http://tex.stackexchange.com/questions/10138/change-section-fonts Change the fonts]
+** [http://tex.stackexchange.com/questions/106964/could-not-insert-pdf-graphics Fix PDF figures]
 
 = Collaborative Writing =
 * [https://www.writelatex.com/ writeLaTeX]
