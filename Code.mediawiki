@@ -14,8 +14,9 @@
 ** [[Web Programming]]
 ** [http://learnxinyminutes.com/ Learn X in Y minutes]
 * Operating Systems
-** [[Linux]]
 ** [[Android]]
+** [[Linux]]
+** [[Windows]]
 * [[3D]]
 * [[Automotive Software]]
 * [[Numerical Computation]]
