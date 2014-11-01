@@ -35,6 +35,7 @@
 * [Startups in Iran](http://www.shenoto.com/post/459)
 * [Binam Podcast](http://binamcast.ir/)
 * [Amir Tehrani](https://soundcloud.com/amirmehrani)
+* [http://www.farsibiz.com/6295/ Farsibiz]
 
 ## Weblogs
 * [Business of Software](http://www.businessofsoftware.ir/)
