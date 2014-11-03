@@ -19,6 +19,7 @@
 ** [[Windows]]
 * [[3D]]
 * [[Automotive Software]]
+* [[Cloud Computing]]
 * [[Numerical Computation]]
 * [[Open Source]]
 * [[Software Development]]
