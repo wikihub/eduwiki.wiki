@@ -41,6 +41,7 @@
 * [78 Tools for writing and previewing Markdown](http://mashable.com/2013/06/24/markdown-tools/)
 * [Pandoc seed project](https://github.com/Dashed/pandoc-seed-project)
 * [mdpress](http://documentup.com/egonschiele/mdpress/)
+* [Rippledoc](http://www.unexpected-vortices.com/sw/rippledoc/index.html)
 
 ## Resources
 * [What is Markdown](http://whatismarkdown.com/)
