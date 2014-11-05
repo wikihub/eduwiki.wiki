@@ -39,6 +39,9 @@
 ** Use XeLaTeX
 ** [http://tex.stackexchange.com/questions/10138/change-section-fonts Change the fonts]
 ** [http://tex.stackexchange.com/questions/106964/could-not-insert-pdf-graphics Fix PDF figures]
+* How to include PDF pages in LaTeX
+** {\includepdf[pages={1-6},height=\textheight,frame=false,offset=-5 0,trim=70
+  100 70 60,pagecommand={\thispagestyle{myheadings}}]{fig/figure.pdf}}
 
 = Collaborative Writing =
 * [https://www.writelatex.com/ writeLaTeX]
