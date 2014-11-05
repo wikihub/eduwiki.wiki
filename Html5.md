@@ -17,3 +17,8 @@
 
 # Math
 * [Mathjax lazyload](https://github.com/Dashed/mathjax-lazyload)
+
+# Books
+
+# Games
+* [Coloring game](http://codecanyon.net/item/coloring-book-html5-game/6163303)
