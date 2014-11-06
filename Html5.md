@@ -30,6 +30,7 @@
 * [ePub Weekly](http://epubweekly.wordpress.com/)
 * [Kotobee](http://www.kotobee.com/)
 * [Soft Cover](https://www.softcover.io/)
+* [Digital Publishing](http://getdpd.com/)
 
 # Games
 * [Coloring game](http://codecanyon.net/item/coloring-book-html5-game/6163303)
