@@ -25,6 +25,7 @@
 * [Interactive children's books for tablets](http://theappslab.com/2011/07/12/interactive-childrens-books-for-tablets/)
 * [eBOUND Canada](http://eboundcanada.org/)
 * [Alefba](http://alefba.us/)
+* [eBook Ninjas](http://ebookninjas.com/)
 
 # Games
 * [Coloring game](http://codecanyon.net/item/coloring-book-html5-game/6163303)
