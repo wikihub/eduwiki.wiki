@@ -27,6 +27,7 @@
 * [eBOUND Canada](http://eboundcanada.org/)
 * [Alefba](http://alefba.us/)
 * [eBook Ninjas](http://ebookninjas.com/)
+* [ePub Weekly](http://epubweekly.wordpress.com/)
 
 # Games
 * [Coloring game](http://codecanyon.net/item/coloring-book-html5-game/6163303)
