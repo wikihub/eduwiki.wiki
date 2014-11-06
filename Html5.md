@@ -37,3 +37,4 @@
 
 # RTL Support
 * [Readying your site for RTL](http://tech.pro/tutorial/1738/readying-your-site-for-rtl)
+* [Amir Farsi](https://mozillians.org/en-US/u/amir.farsi/)
