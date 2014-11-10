@@ -34,6 +34,7 @@
 * [http://www.latextemplates.com/ LaTeX Templates]
 * [http://texblog.net/ TeXblog ]
 * [http://www.mitchr.me/SS/refc/media/refc_latex.pdf LaTeX reference card]
+* [http://science.thilucmic.fr/spip.php?article5 Documentation en ligne sur LaTeX]
 * [http://faculty.washington.edu/gyollin/docs/Latex.pdf LaTeX, Lyx and knitr]
 * How make a LaTeX document look like a Word document:
 ** Use XeLaTeX
