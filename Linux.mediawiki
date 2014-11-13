@@ -7,5 +7,8 @@
 * [http://xmodulo.com/2013/04/how-to-mount-remote-directory-over-ssh-on-linux.html How to mount a remote directory over ssh on Linux]
 * Inside of the terminal type in sudo xkill; then click on any window to kill it. This command makes your cursor act like a terminator, deadly.
 
+= Remote Desktop =
+* [https://github.com/Kitware/ParaView/tree/master/Web/Documentation/guides/virtualgl_turbovnc_howto How to set up VirtualGL and TurboVNC]
+
 = Resources =
 * [http://lists.gnu.org/archive/html/ GNU mailing lists]
