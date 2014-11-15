@@ -9,6 +9,7 @@
 
 = Remote Desktop =
 * [https://github.com/Kitware/ParaView/tree/master/Web/Documentation/guides/virtualgl_turbovnc_howto How to set up VirtualGL and TurboVNC]
+* [http://www.admin-magazine.com/Articles/Guacamole-Remote-Desktop Guacamole Remote Desktop]
 
 = Resources =
 * [http://lists.gnu.org/archive/html/ GNU mailing lists]
