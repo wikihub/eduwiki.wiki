@@ -8,7 +8,7 @@
 * Inside of the terminal type in sudo xkill; then click on any window to kill it. This command makes your cursor act like a terminator, deadly.
 
 = Remote Desktop =
-* [https://github.com/Kitware/ParaView/tree/master/Web/Documentation/guides/virtualgl_turbovnc_howto How to set up VirtualGL and TurboVNC]
+* [https://github.com/Kitware/ParaView/tree/master/Web/Documentation/guides/virtualgl_turbovnc_howto How to set up VirtualGL (vglrun) and TurboVNC]
 * [http://www.admin-magazine.com/Articles/Guacamole-Remote-Desktop Guacamole Remote Desktop]
 
 = Resources =
