@@ -44,6 +44,9 @@
 ** [http://www.englishsoftware.org/ Professional Grammar Check & Writing Tool - English Software] 
 * [http://phdtools.blogspot.ca/ PhDTools]
 
+== Pandoc ==
+* [http://www.dexy.it/docs/what-is-dexy.html Dexy]
+
 = Reference Management =
 * [http://www.qiqqa.com/ Qiqqa]
 * [http://www.mendeley.com/ Mendeley]
