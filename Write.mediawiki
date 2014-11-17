@@ -33,7 +33,6 @@
 ** [[HTML5]]
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
-** [http://johnmacfarlane.net/pandoc/ Pandoc]
 ** [http://jemdoc.jaboc.net/ jemdoc]
 * Mind Maps
 ** [http://www.mind-mapping.org/ Mind Mapping]
@@ -45,7 +44,9 @@
 * [http://phdtools.blogspot.ca/ PhDTools]
 
 == Pandoc ==
+* [http://johnmacfarlane.net/pandoc/ Pandoc]
 * [http://www.dexy.it/docs/what-is-dexy.html Dexy]
+* [https://github.com/jgm/pandocfilters Pandoc filters]
 
 = Reference Management =
 * [http://www.qiqqa.com/ Qiqqa]
