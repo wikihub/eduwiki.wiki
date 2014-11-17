@@ -46,6 +46,7 @@
 * [Pandoc seed project](https://github.com/Dashed/pandoc-seed-project)
 * [mdpress](http://documentup.com/egonschiele/mdpress/)
 * [Rippledoc](http://www.unexpected-vortices.com/sw/rippledoc/index.html)
+* [wkhtmltopdf](http://wkhtmltopdf.org/)
 
 ## Resources
 * [What is Markdown](http://whatismarkdown.com/)
