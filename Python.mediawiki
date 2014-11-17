@@ -31,7 +31,7 @@
 * [http://www.zeromq.org/ 0MQ]
 * [https://github.com/pleabargain/ipynb_notebooks ipynb Notebooks]
 * [http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/notebooks/Custom%20Display%20Logic.ipynb  IPython output format]
-* [http://tooblippe.github.io/zapycon2013_ipython_science/ IPython Talk]
+* [http://tooblippe.github.io/zapycon2013_ipython_science/ IPython in action creating reproducible and publishable interactive work]
 
 = Learning =
 * [http://docs.python-guide.org/en/latest/ The Hitchhiker’s Guide to Python!]
