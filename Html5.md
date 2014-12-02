@@ -19,6 +19,7 @@
 * [Mathjax lazyload](https://github.com/Dashed/mathjax-lazyload)
 
 # Books
+* [HTMLBook](https://github.com/oreillymedia/HTMLBook)
 * [Lean Pub](https://leanpub.com/)
 * [SunTec Digital](http://www.suntecdigital.com/ebook-conversion-services/animated-interactive-ebooks-html5-css3.html)
 * [Sidubara](https://www.youtube.com/watch?v=fISMFlRSdJs)
