@@ -8,8 +8,9 @@
 * [HTML5 Boilerplate](http://html5boilerplate.com/)
 * [CSS frameworks](http://mashable.com/2013/04/26/css-boilerplates-frameworks/)
 
-# Editors
+# Tools
 * [Brackets](http://brackets.io/)
+* [Adapt Learning](https://community.adaptlearning.org/)
 
 # CSS
 * [CSS Zen Garden](http://csszengarden.com/)
