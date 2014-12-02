@@ -6,6 +6,7 @@ Online Presentation
 -   [Speaker Deck](https://speakerdeck.com/)
 -   [Projeqt](http://www.projeqt.com/)
 -   [Bunkr](https://www.bunkr.me)
+- [Presentation Tools](http://www.hongkiat.com/blog/presentation-tools/)
 
 HTML5 Slides
 ============
