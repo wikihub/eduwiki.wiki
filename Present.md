@@ -7,6 +7,7 @@ Online Presentation
 -   [Projeqt](http://www.projeqt.com/)
 -   [Bunkr](https://www.bunkr.me)
 - [Presentation Tools](http://www.hongkiat.com/blog/presentation-tools/)
+- [Video in RStudio](http://www.biostat.jhsph.edu/~lcollado/misc/video_in_beamer/video_in_web_slides.Rmd)
 
 HTML5 Slides
 ============
