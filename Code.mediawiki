@@ -4,12 +4,14 @@
 ** [[ Java ]]
 ** [[ JavaScript ]]
 ** [[ Julia ]]
-** [[ MATLAB ]]
 ** [[ Python ]]
 ** [[Scilab]]
 ** [http://www.rust-lang.org/ Rust]
 ** [[Web Programming]]
 ** [http://learnxinyminutes.com/ Learn X in Y minutes]
+* Numerical Computation
+** [[ MATLAB ]]
+** [https://www.gnu.org/software/octave/ Octave]
 * Computer Algebra Systems
 ** [[ Maple ]]
 ** [[ Mathematica]]
