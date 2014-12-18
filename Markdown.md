@@ -26,6 +26,7 @@
 
 ## Blog
 * [Installing Jekyll on Windows](http://thedustytome.blogspot.ca/2014/02/getting-jekyll-up-and-running-on-windows.html)
+* [Writing with Markdown in Stata](http://haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 
 ## Web
 * [Poole](https://bitbucket.org/obensonne/poole)
