@@ -2,7 +2,31 @@
 
 ## Montreal
 * http://vmersion.technology
+* http://www.intuitic.com
+* http://www.challengeu.com
+* http://context.reelyactive.com
+* http://www.curiousgizmos.com
+* https://www.gradeslam.org
+* http://fanzineapp.com
+* http://dronecity.net
+* http://www.mightycast.com
+* http://entertainmentlabs.com
+* http://www.instagrad.ca/en/home/
+* http://www.decodeglobal.com/
+* http://eruditescience.com/
+* https://www.classtrak.com/
+* http://kreate.ca/
+* http://builtinmtl.com/
+
+## Ottawa
+* http://www.startupottawa.ca/
+
 ## Toronto
+* http://jobs.startupnorth.ca/
+* http://www.techvibes.com/job/toronto
+* http://torontotechjobs.wordpress.com/
+
+
 # Iran
 * [Iran Tech Hub](http://www.irantechhub.com/startupcast-and-karya/)
 * [Wise up](http://wiseup.ir/)
