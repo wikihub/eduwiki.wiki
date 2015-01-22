@@ -23,6 +23,7 @@
 * [atavist, markdown site generator](https://npmjs.org/package/atavist)
 * [RStudio](https://www.rstudio.com/)
     * [Slidify](http://slidify.org/index.html)
+* [Markdown for Mac](http://mac.appstorm.net/roundups/productivity-roundups/35-markdown-apps-for-the-mac/)
 
 ## Blog
 * [Installing Jekyll on Windows](http://thedustytome.blogspot.ca/2014/02/getting-jekyll-up-and-running-on-windows.html)
