@@ -41,6 +41,7 @@
 * [http://www.webgl.com/ WebGL: All about OpenGL ES 2.0 for the Web] 
 * [http://granular.cs.umu.se/browserphysics/ Browser Physics]
 * [http://tonyparisi.wordpress.com/ Tony Parisi]
+* [http://wellcaffeinated.net/PhysicsJS/ PhysicsJS]
 
 === Three.js ===
 * [http://jeromeetienne.github.com/tquery/docs/ Class Index | tQuery library] 
