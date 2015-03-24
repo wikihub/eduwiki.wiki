@@ -51,3 +51,6 @@
 
 ## Resources
 * [What is Markdown](http://whatismarkdown.com/)
+
+## Examples
+* [RMarkdown example](https://github.com/bbest/rmarkdown-example)
