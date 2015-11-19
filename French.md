@@ -3,3 +3,4 @@
 * Elementary French 2 – [Free Web Course](http://oli.cmu.edu/courses/free-open/french-ii-course-details/) – Carnegie Mellon
 * French in Action - [Free Online Video](http://www.learner.org/resources/series83.html#) –  Yale University
 * French 1 & French 2 – [Free Web Course](http://oli.web.cmu.edu/openlearning/forstudents/freecourses/french) – Carnegie Mellon
+* [Learn French with Alexa](https://www.youtube.com/user/learnfrenchwithalexa)
