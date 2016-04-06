@@ -9,6 +9,7 @@
 * [Read the Docs](https://readthedocs.org/)
 
 ## Editors
+* [CuteMarkEd](https://cloose.github.io/CuteMarkEd/)
 * [Hallo](http://hallojs.org/)
 * [Strapdownjs](http://strapdownjs.com/) - [Mathjax support with conflict](https://gist.github.com/memeplex/6309540)
 * [Texts](http://www.texts.io/)
