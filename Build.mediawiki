@@ -6,6 +6,7 @@
 * [[LEGO MINDSTORMS]]
 * [[Raspberry Pi]]
 * [[Robots]]
+* [[Cars]]
 * [[RC Cars]]
 * [[SBC]]
 
