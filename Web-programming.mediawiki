@@ -41,12 +41,7 @@
 * [https://www.djangoproject.com/ django]
 * [http://homepages.see.leeds.ac.uk/~eeaol/about/ Poole]
 * [http://staticsitegenerators.net/ Static site generators]
-== Flask ==
-* [http://flask.pocoo.org/ Flask]
-* [http://flaskbook.com/ Flask book]
-* [http://blog.miguelgrinberg.com/index Miguel Grinberg]
-* [https://realpython.com/blog/python/flask-by-example-part-1-project-setup/ Flask by example]
-* [https://www.youtube.com/watch?v=FGrIyBDQLPg Flask by example video]
+* [[Flask]]
 
 = WordPress =
 * [http://wordpress.com/ WordPress.com]
