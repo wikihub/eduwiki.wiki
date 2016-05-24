@@ -4,3 +4,4 @@
 * [http://blog.miguelgrinberg.com/index Miguel Grinberg]
 * [https://realpython.com/blog/python/flask-by-example-part-1-project-setup/ Flask by example]
 * [https://www.youtube.com/watch?v=FGrIyBDQLPg Flask by example video]
+* [http://codehandbook.org/creating-restful-api-using-python-flask-mysql/ Creating RESTful API Using Python Flask & MySQL]
