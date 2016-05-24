@@ -42,6 +42,7 @@
 * [http://homepages.see.leeds.ac.uk/~eeaol/about/ Poole]
 * [http://staticsitegenerators.net/ Static site generators]
 * [[Flask]]
+* [[Firebase]]
 
 = WordPress =
 * [http://wordpress.com/ WordPress.com]
