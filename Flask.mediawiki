@@ -10,5 +10,5 @@
 * [https://www.youtube.com/playlist?list=PLQVvvaa0QuDc_owjTbIY4rbgXOFkUYOUB Practical Flask web development tutorials]
 
 == Finance ==
-* [https://www.youtube.com/user/sentdex/playlists?shelf_id=21&view=50&sort=dd Finance and investing]
+* [https://www.youtube.com/user/sentdex/playlists?shelf_id=21&view=50&sort=dd Python for Finance]
 * [https://www.youtube.com/playlist?list=PLQVvvaa0QuDeN06s5ervxTfTcVvt-xpZN Python for Finance with Zipline and Quantopian]
