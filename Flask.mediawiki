@@ -12,3 +12,6 @@
 == Finance ==
 * [https://www.youtube.com/user/sentdex/playlists?shelf_id=21&view=50&sort=dd Python for Finance]
 * [https://www.youtube.com/playlist?list=PLQVvvaa0QuDeN06s5ervxTfTcVvt-xpZN Python for Finance with Zipline and Quantopian]
+
+== Cookie Cutter ==
+* [https://github.com/audreyr/cookiecutter Cookie Cutter]
