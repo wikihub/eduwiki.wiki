@@ -35,6 +35,8 @@
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://jemdoc.jaboc.net/ jemdoc]
+* Wiki
+** [http://www.connectedtext.com/ ConnectedText]
 * Mind Maps
 ** [http://www.mind-mapping.org/ Mind Mapping]
 * Grammar
