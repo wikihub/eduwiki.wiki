@@ -32,6 +32,7 @@
 ** [[Emacs]]
 ** [[LaTeX]]
 ** [[HTML5]]
+** [https://github.com/hplgit/doconce DocOnce] 
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://jemdoc.jaboc.net/ jemdoc]
