@@ -6,6 +6,7 @@
 * To add a custom application to "Open with", install thunar
 * [http://xmodulo.com/2013/04/how-to-mount-remote-directory-over-ssh-on-linux.html How to mount a remote directory over ssh on Linux]
 * Inside of the terminal type in sudo xkill; then click on any window to kill it. This command makes your cursor act like a terminator, deadly.
+* [https://www.howtoforge.com/tutorial/howto-set-a-static-ip-on-ubuntu/ How to set a static IP on Ubuntu]
 
 = GPU Acceleration =
 * [http://askubuntu.com/questions/289459/nvidia-drivers-installed-but-not-used#comment426670_308504 Nvidia drivers installed but not used]
