@@ -26,6 +26,15 @@
 * [https://bitbucket.org/ Bitbucket]
 * [https://launchpad.net/ Launchpad]
 
+== Notes ==
+* [http://bitdrift.com/post/4534738938/fork-your-own-project-on-github To fork your own repository]:
+** create a new repos
+** clone it on your computer
+** add the original repos as upstream source; git remote add upstream [url]
+** fetch and merge upstream: git fetch upstream & git merge upstream/master
+** push: git push
+
+
 = Source Code Editor =
 * [[Emacs]]
 * [http://www.eclipse.org/ Eclipse]
