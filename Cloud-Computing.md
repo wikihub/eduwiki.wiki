@@ -2,6 +2,8 @@
 * [Coding Ground](http://www.tutorialspoint.com/codingground.htm)
 * [Octave Online](http://octave-online.net)
 
-# Amazon Web Services
-## Python
+# Python
+* [Jupyter](http://jupyter.org/)
+* [Beaker](http://beakernotebook.com/)
+* [Rodeo](https://github.com/yhat/rodeo)
 * [How to install IPython on AWS](https://gist.github.com/iamatypeofwalrus/5183133)
