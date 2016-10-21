@@ -4,6 +4,7 @@
 
 # Python
 * [Jupyter](http://jupyter.org/)
+   * [How to install IPython on AWS](https://gist.github.com/iamatypeofwalrus/5183133)
 * [Beaker](http://beakernotebook.com/)
 * [Rodeo](https://github.com/yhat/rodeo)
-* [How to install IPython on AWS](https://gist.github.com/iamatypeofwalrus/5183133)
+
