@@ -25,6 +25,7 @@
 ** [[Linux]]
 ** [[Windows]]
 * [[3D]]
+* [[Game Programming]]
 * [[Automotive Software]]
 * [[Cloud Computing]]
 * [[Numerical Computation]]
