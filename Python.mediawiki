@@ -9,6 +9,9 @@
 = Packages =
 * [http://code.google.com/p/mpmath/ mpMath]
 
+== SymPy ==
+* [https://github.com/massimo-nocentini/pacc/tree/74c6bd9c32ed1b0f5b22fe542aafd276d0e69945/paa-course An introduction to SymPy]
+
 = Web =
 * [https://www.djangoproject.com/ Django]
 * [http://pinaxproject.com/ Pinax]
