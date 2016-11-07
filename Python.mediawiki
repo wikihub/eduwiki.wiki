@@ -17,7 +17,8 @@
 * [http://docs.python.org/2/howto/webservers.html  How to use Python in the Web]
 * [http://wiki.python.org/moin/WebProgramming Web Programming]
 
-== IPython ==
+== Jupyter ==
+* [https://github.com/massimo-nocentini/pacc/blob/74c6bd9c32ed1b0f5b22fe542aafd276d0e69945/paa-course/an-introduction-to-sympy.ipynb An introduction to Jupyter]
 * [http://ipython.org/ iPython]
 * [https://github.com/ipython/ipython/wiki/Projects-using-IPython Projects Using IPython]
 * [http://ipython.org/ipython-doc/dev/interactive/htmlnotebook.html HTML Notebook]
