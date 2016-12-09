@@ -76,6 +76,7 @@
 
 = Tips =
 * [http://tex.stackexchange.com/questions/77646/how-to-typset-the-symbol-caret-circumflex-hat How to typeset the caret\circumflex\hat symbol]
+* [http://tex.stackexchange.com/questions/336771/latexmk-script-could-not-be-found Install latexmk]
 
 = Tools =
 * [http://peterwittek.com/comparing-latex-conversion-tools.html Comparing LaTeX conversion tools]
