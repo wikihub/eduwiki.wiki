@@ -36,6 +36,7 @@
 ** [http://docutils.sourceforge.net/ Docutils]
 ** [http://sphinx-doc.org/ Sphinx]
 ** [http://jemdoc.jaboc.net/ jemdoc]
+** [https://github.com/wsshin/jemdoc_mathjax jemdoc mathjax]
 * Wiki
 ** [http://www.connectedtext.com/ ConnectedText]
 * Mind Maps
