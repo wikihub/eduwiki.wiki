@@ -5,6 +5,10 @@
 * [Postscapes](http://postscapes.com/)
 * [Diary of Things](http://diaryofthings.com/)
 
+# Software
+
+* [PlatformIO](http://platformio.org/)
+
 # Middlewares
 
 ## Robot Operating System
