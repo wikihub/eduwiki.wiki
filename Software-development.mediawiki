@@ -39,6 +39,8 @@
 * [[Emacs]]
 * [http://www.eclipse.org/ Eclipse]
 * [http://notepad-plus-plus.org Notepad++]
+* [https://atom.io/ Atom]
+** [http://flight-manual.atom.io/using-atom/sections/basic-customization/#_customizing_language_recognition Customizing language recognition]
 
 = Cloud Computing =
 * [https://koding.com/ Koding]
