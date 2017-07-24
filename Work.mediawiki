@@ -109,7 +109,6 @@
 = Japan =
 == Toyota ==
 * [http://www.cs.cmu.edu/~svc/talks/20070827-kapinski.html James Kapinski:Ellipsoidal Techniques for Reachable Set Estimation] 
-* [http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/k/Kapinski:James.html DBLP: James Kapinski] 
 * [http://www.engin.umich.edu/research/controls/winter05/Butts.html U of M College of Engineering Control Seminar Series] 
 * [http://www.engin.umich.edu/newscenter/pubs/engineer/10S/womenineng/sun.html Jing Sun | Michigan Engineering] 
 * [http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.6.9681 CiteSeerX — On Systematic Simulation of Open Continuous Systems] 
