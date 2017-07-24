@@ -25,6 +25,11 @@
 * http://jobs.startupnorth.ca/
 * http://www.techvibes.com/job/toronto
 * http://torontotechjobs.wordpress.com/
+* https://robotplaytime.com/
+* http://www.inspiredrobotics.cc/
+* https://angel.co/recreate-robotics
+* https://www.reforgesconstellation.com/
+* https://www.docpod.com/
 
 
 # Iran
