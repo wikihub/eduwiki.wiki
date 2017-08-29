@@ -12,6 +12,7 @@
 
 == Admin ==
 * [https://danidee10.github.io/2016/11/14/flask-by-example-7.html Spin up an Admin dashboard quickly and easily with Flask-Admin]
+* [http://examples.flask-admin.org/ Flask-Admin examples]
 
 == Cookiecutter ==
 * [https://github.com/audreyr/cookiecutter Cookiecutter]
