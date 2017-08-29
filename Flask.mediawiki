@@ -22,3 +22,6 @@
 * [https://github.com/mbr/flask-bootstrap Ready-to-use Twitter-bootstrap for use in Flask]
 * [https://github.com/esbullington/flask-bootstrap A Flask app template with integrated SQLAlchemy, authentication, and Bootstrap frontend]
 * [https://github.com/hansonkd/FlaskBootstrapSecurity A Flask Application with Twitter Bootstrap, Flask-Security, MongoEngine, Gmail, and User Registration preconfigured]
+
+== Yeoman ==
+* [http://yeoman.io/ Yeoman]
