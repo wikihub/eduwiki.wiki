@@ -5,7 +5,7 @@
 * [http://mozillascience.org/ Mozilla Science]
 
 == Mobile Applications ==
-* [https://cssauthor.com/mobile-application-frameworks/ Frameworks]
+* [https://cssauthor.com/mobile-application-frameworks/ HTML5 Frameworks]
 
 === Native Client ===
 * [http://www.theregister.co.uk/2011/09/12/google_native_client_from_all_sides/page1.html Google Native Client from All Sides]
