@@ -9,9 +9,9 @@
 * [https://www.youtube.com/playlist?list=PLQVvvaa0QuDcOS4l8RCWh0olq_je0OKaP Flask web development within Python]
 * [https://www.youtube.com/playlist?list=PLQVvvaa0QuDc_owjTbIY4rbgXOFkUYOUB Practical Flask web development tutorials]
 * [http://burhan.io/python-web-development-with-flask/ Introduction to Python Web development with Flask]
-== Finance ==
-* [https://www.youtube.com/user/sentdex/playlists?shelf_id=21&view=50&sort=dd Python for Finance]
-* [https://www.youtube.com/playlist?list=PLQVvvaa0QuDeN06s5ervxTfTcVvt-xpZN Python for Finance with Zipline and Quantopian]
+
+== Admin ==
+* [https://danidee10.github.io/2016/11/14/flask-by-example-7.html Spin up an Admin dashboard quickly and easily with Flask-Admin]
 
 == Cookiecutter ==
 * [https://github.com/audreyr/cookiecutter Cookiecutter]
