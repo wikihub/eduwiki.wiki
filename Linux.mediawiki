@@ -14,7 +14,7 @@
 = GPU Acceleration =
 * [http://askubuntu.com/questions/289459/nvidia-drivers-installed-but-not-used#comment426670_308504 Nvidia drivers installed but not used]
 = Remote Desktop =
-* [https://github.com/Kitware/ParaView/tree/master/Web/Documentation/guides/virtualgl_turbovnc_howto How to set up VirtualGL (vglrun) and TurboVNC]
+* [https://kitware.github.io/paraviewweb/docs/virtualgl_turbovnc_howto.html How to set up VirtualGL (vglrun) and TurboVNC]
 * [http://www.admin-magazine.com/Articles/Guacamole-Remote-Desktop Guacamole Remote Desktop]
 * [http://remotespark.com/android_solution.html RemoteSpark]
 
