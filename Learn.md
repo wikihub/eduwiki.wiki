@@ -26,6 +26,7 @@
 -   [Work.com](http://www.work.com/) - An extensive directory of how-to guides for beginning entrepreneurs.
 
 ## Online Courses
+-   [Class Central](https://www.classcentral.com/)
 -   [EECI](http://www.eeci-institute.eu/index.php?p=GSC)
 -   [Udemy - Academy of You](http://www.udemy.com/)
 -   [The Open Academy](http://theopenacademy.com/)
