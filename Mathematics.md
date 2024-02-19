@@ -17,3 +17,5 @@
 * [UCMAS - Mental Math Schools](http://www.ucmas.ca/)
 * [Trachtenberg Speed Math](http://speed-math.com/)
 * [Trachtenberg System](http://drtayeb.files.wordpress.com/2011/05/trachtenberg-system.pdf)
+
+# Visualization
